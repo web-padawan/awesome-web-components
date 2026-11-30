@@ -301,6 +301,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [`<player-x>`](https://github.com/playerxo/playerx) - Media player web component.
 - [`<progressive-image>`](https://github.com/andreruffert/progressive-image-element) - Custom element to progressively enhance image placeholders.
 - [`<qr-code>`](https://github.com/bitjson/qr-code) – Web component for rendering customizable, animate-able, SVG-based QR codes.
+- [`<qrdx-code>`](https://github.com/qrdxinc/qrdx/tree/main/packages/qrdx) - Custom element for styled SVG QR codes with gradients, logos and frames, and PNG, SVG or PDF export.
 - [`<range-slider>`](https://github.com/andreruffert/range-slider-element) - Accessible range slider custom element with keyboard support.
 - [`<rapi-doc>`](https://github.com/mrin9/RapiDoc) - Web component for creating documentation from OpenAPI Specification.
 - [`<shader-doodle>`](https://github.com/halvves/shader-doodle) - Web component for writing and rendering shaders.
