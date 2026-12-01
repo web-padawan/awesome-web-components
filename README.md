@@ -510,6 +510,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [How To Automate Shadow DOM In Selenium WebDriver](https://www.lambdatest.com/blog/shadow-dom-in-selenium/) - Locating Shadow DOM elements using Selenium WebDriver in a Maven project.
 - [Native Automation support for Shadow DOM](https://staleelement.medium.com/native-automation-support-for-shadow-dom-with-webdriverio-and-cypress-chapter-3-26249a589f5e) - Shadow DOM and open-source testing frameworks.
 - [Open Web Components: Testing](https://open-wc.org/docs/testing/testing-package/) - Opinionated package that combines and configures testing libraries.
+- [Pending Cart Saves Across Removal and Replacement](https://github.com/vicatnight/storefront-regression-lab/blob/7ee005e98d4306c3e13790a3eb747d7845eecfd1/quantity-save-review/lifecycle/README.md) - Controlled Chrome fixture for pending saves across custom-element removal and replacement, with pinned source and an intentionally failing guard mutation.
 - [query-selector-shadow-dom](https://github.com/webdriverio/query-selector-shadow-dom) - querySelector that can pierce Shadow DOM roots, useful for automated testing.
 - [shadow-automation-selenium](https://github.com/sukgu/shadow-automation-selenium) - Shadow DOM automation using Selenium.
 - [Test web components with Playwright](https://alexbilson.dev/plants/technology/test-web-components-with-playwright/) - So you’ve created a native web component or two. How do you test them in popular browsers?
