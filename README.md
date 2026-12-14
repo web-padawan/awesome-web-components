@@ -324,6 +324,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Brightspace UI core](https://github.com/BrightspaceUI/core) - Collection of web components for building Brightspace applications.
 - [Burnish Components](https://github.com/danfking/burnish/tree/main/packages/components) - Web components for rendering MCP tool-call output as UI.
 - [Clever components](https://github.com/CleverCloud/clever-components) - Collection of Web Components made by Clever Cloud.
+- [CryptoRill](https://github.com/cryptorill/web-components) - Framework-agnostic crypto UI components built as standard custom elements, with React, Vue, and Angular wrappers.
 - [Curvenote](https://github.com/curvenote/article) - Web components for creating interactive scientific articles.
 - [DataFormsJS](https://github.com/dataformsjs/dataformsjs) - Standalone Components for SPA routing, displaying data from web services, and more.
 - [Dile Components](https://github.com/Polydile/dile-components) - General use Web Components for websites and applications.
