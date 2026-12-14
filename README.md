@@ -245,6 +245,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 
 ### Styling
 
+- [Cross-Boundary CSS Features for Theming and Layout in Shadow DOM](https://shadow-dom-css.adobe.com/articles/cross-boundary-css-theming-layout-shadow-dom/)
 - [Does shadow DOM improve style performance?](https://nolanlawson.com/2021/08/15/does-shadow-dom-improve-style-performance/)
 - [Eschewing Shadow DOM](https://every-layout.dev/blog/eschewing-shadow-dom/)
 - [How Nordhealth uses Custom Properties in Web Components](https://web.dev/custom-properties-web-components/)
