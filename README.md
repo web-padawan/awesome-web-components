@@ -552,6 +552,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Web Components Tools: A Comparison](https://developer.vonage.com/en/blog/web-components-tools-a-comparison)
 - [Where to begin building Web Components? - The Basics](https://dev.to/alangdm/where-to-begin-building-web-components-the-basics-3b78)
 - [Where to begin building Web Components? - Class-based Libraries](https://dev.to/alangdm/where-to-begin-building-web-components-class-based-libraries-18m6)
+- [Web Components: Custom Elements, Shadow DOM and templates](https://html5advent.com/guides/web-components)
 
 ## Insights
 
