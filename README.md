@@ -382,11 +382,9 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 
 ### React
 
-- [3 Approaches to Integrate React with Custom Elements](https://css-tricks.com/3-approaches-to-integrate-react-with-custom-elements/)
-- [Building Interoperable Web Components That Even Work With React](https://css-tricks.com/building-interoperable-web-components-react/)
-- [How to use Web Components in React](https://www.robinwieruch.de/react-web-components)
-- [Rendering React Components With Custom Elements](https://guillaumebriday.fr/rendering-react-components-with-custom-elements)
-- [Using Web Components With Next (or Any SSR Framework)](https://css-tricks.com/using-web-components-with-next-or-any-ssr-framework/)
+- [React 19 and Web Component Examples](https://blog.master.dev/react-19-and-web-component-examples/)
+- [React Docs: Custom HTML elements](https://react.dev/reference/react-dom/components#custom-html-elements)
+- [The Quest for SSR with Web Components: A Stencil Developer's Journey](https://ionic.io/blog/the-quest-for-ssr-with-web-components-a-stencil-developers-journey)
 
 ### Vue
 
