@@ -55,8 +55,7 @@ A curated list of awesome Web Components resources.
   - [Presentations](#presentations)
   - [Talks](#talks)
 - [Usage Metrics](#usage-metrics)
-  - [Web Platform Tests](#web-platform-tests)
-- [Miscellaneous](#miscellaneous)
+- [Web Platform Tests](#web-platform-tests)
 - [Archive](#archive)
   - [Polyfills](#polyfills)
   - [History](#history)
@@ -474,17 +473,12 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [Chrome Platform Status: `ElementAttachShadow`](https://chromestatus.com/metrics/feature/timeline/popularity/804)
 - [Chrome Platform Status: `HTMLTemplateElement`](https://chromestatus.com/metrics/feature/timeline/popularity/2769)
 
-### Web Platform Tests
+## Web Platform Tests
 
 - [wpt/css-shadow](https://github.com/web-platform-tests/wpt/tree/master/css/css-shadow/part)
 - [wpt/custom-elements](https://github.com/web-platform-tests/wpt/tree/master/custom-elements)
 - [wpt/shadow-dom](https://github.com/web-platform-tests/wpt/tree/master/shadow-dom)
 - [wpt/template-element](https://github.com/web-platform-tests/wpt/tree/master/html/semantics/scripting-1/the-template-element)
-
-## Miscellaneous
-
-- [Vaadin Directory](https://vaadin.com/directory) - Publish, discuss and rate web components
-- [webcomponents.org](http://webcomponents.org/) - Discuss &amp; share web components.
 
 ## Archive
 
