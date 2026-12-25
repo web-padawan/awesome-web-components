@@ -17,7 +17,7 @@ A project must meet all of these requirements:
 - **Foundation**: Custom elements are the core of the project. Framework wrappers around them are fine.
 - **Age**: The first public release is at least 6 months old.
 - **Activity**: The repository has commits from the last 12 months.
-- **Contributors**: At least two people have contributed meaningful work. Bots and AI agents do not count.
+- **Contributors**: At least two people have contributed meaningful work. Bots and AI agents do not count. One maintainer is enough if the project has been active for at least 2 years.
 - **Adoption**: People other than the authors use the project.
 - **Documentation**: The project has public documentation in English.
 
@@ -34,6 +34,7 @@ It does not matter whether the code was written with AI tools. It matters who us
 - The content covers current web standards, not deprecated APIs.
 - The content has a named author.
 - The content adds something that the listed resources do not cover.
+- Books are available to read or buy. Early access is fine.
 
 ## Pull Request
 
@@ -52,7 +53,7 @@ It does not matter whether the code was written with AI tools. It matters who us
 - For projects, link to the source repository if it is public.
 - Write one short, factual description. Do not use marketing language.
 - Do not start the description with `A` or `An`.
-- Add the entry to the relevant category in **alphabetical order**.
+- Add the entry to the relevant category in **alphabetical order**. In Advocacy, list the newest articles first.
 - Check your spelling and grammar.
 
 ## Review
