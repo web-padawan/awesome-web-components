@@ -36,7 +36,6 @@ A curated list of awesome Web Components resources.
 - [Libraries](#libraries)
   - [Class Based](#class-based)
   - [Functional](#functional)
-  - [Integrations](#integrations)
 - [Frameworks](#frameworks)
   - [Interoperability](#interoperability)
   - [Angular](#angular)
@@ -351,11 +350,8 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [haunted](https://github.com/matthewp/haunted) - React's Hooks API implemented for web components.
 - [hybrids](https://github.com/hybridsjs/hybrids) - UI library for creating Web Components with simple and functional API.
 - [pion](https://github.com/pionjs/pion) - React's Hooks API for web components with lit-html.
-- [Solid Element](https://github.com/solidjs/solid/tree/main/packages/element) - Library that extends Solid adding Custom Web Components and extensions.
-
-### Integrations
-
 - [preact-custom-element](https://github.com/preactjs/preact-custom-element) - Generate/register a custom element from a preact component.
+- [Solid Element](https://github.com/solidjs/solid/tree/main/packages/element) - Library that extends Solid adding Custom Web Components and extensions.
 
 ## Frameworks
 
