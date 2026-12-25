@@ -431,7 +431,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 
 - [AMP](https://github.com/ampproject/amphtml) - Web component framework to easily create user-first experiences for the web.
 - [Enhance](https://enhance.dev/docs/) - Web standards-based HTML framework for building lightweight web applications.
-- [Gemkit](https://gemkit.gemjs.org/) - Full-stack Web Components framework built on Gem and Rsbuild with file-based routing, streaming SSR/SSG, compile-time server boundaries, i18n, and native WebMCP support.
+- [Gemkit](https://github.com/mantou132/gem/tree/main/packages/gemkit) - Full-stack Web Components framework built on Gem and Rsbuild with file-based routing, streaming SSR/SSG, compile-time server boundaries, i18n, and native WebMCP support.
 - [Rocket](https://rocket.modern-web.dev) - Modern web setup for static sites with a sprinkle of JavaScript.
 - [Web Components Compiler](https://github.com/ProjectEvergreen/wcc) - Compiler to make server-side rendering of native web components easier.
 - [WebC](https://github.com/11ty/webc) - Framework-independent standalone HTML serializer for generating markup for web components.
