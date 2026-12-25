@@ -18,6 +18,8 @@ A curated list of awesome Web Components resources.
   - [HTML Templates](#html-templates)
   - [CSS Shadow Parts](#css-shadow-parts)
   - [Form Associated Custom Elements](#form-associated-custom-elements)
+  - [Usage Metrics](#usage-metrics)
+  - [Web Platform Tests](#web-platform-tests)
 - [Guides](#guides)
   - [Accessibility](#accessibility)
   - [Best Practices](#best-practices)
@@ -34,7 +36,6 @@ A curated list of awesome Web Components resources.
   - [Class Based](#class-based)
   - [Functional](#functional)
   - [Integrations](#integrations)
-  - [Benchmarks](#benchmarks)
 - [Frameworks](#frameworks)
   - [Interoperability](#interoperability)
   - [Angular](#angular)
@@ -47,12 +48,7 @@ A curated list of awesome Web Components resources.
   - [Testing Solutions](#testing-solutions)
   - [Tools](#tools)
 - [Books](#books)
-- [Insights](#insights)
-  - [Podcasts](#podcasts)
-  - [Presentations](#presentations)
-  - [Talks](#talks)
-- [Usage Metrics](#usage-metrics)
-- [Web Platform Tests](#web-platform-tests)
+- [Talks and Podcasts](#talks-and-podcasts)
 - [Archive](#archive)
   - [Polyfills](#polyfills)
   - [History](#history)
@@ -141,6 +137,19 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Form-Associated Custom Elements in Practice](https://blog.master.dev/form-associated-custom-elements-in-practice/)
 - [Form-Associated Custom Elements: Web Components That Belong in a Form](https://dev.to/grimicorn/form-associated-custom-elements-web-components-that-belong-in-a-form-19kd)
 - [HTML Living Standard: Creating a form-associated custom element](https://html.spec.whatwg.org/dev/custom-elements.html#custom-elements-face-example)
+
+### Usage Metrics
+
+- [Chrome Platform Status: `CustomElementRegistryDefine`](https://chromestatus.com/metrics/feature/timeline/popularity/1689)
+- [Chrome Platform Status: `ElementAttachShadow`](https://chromestatus.com/metrics/feature/timeline/popularity/804)
+- [Chrome Platform Status: `HTMLTemplateElement`](https://chromestatus.com/metrics/feature/timeline/popularity/2769)
+
+### Web Platform Tests
+
+- [wpt/css-shadow](https://github.com/web-platform-tests/wpt/tree/master/css/css-shadow/part)
+- [wpt/custom-elements](https://github.com/web-platform-tests/wpt/tree/master/custom-elements)
+- [wpt/shadow-dom](https://github.com/web-platform-tests/wpt/tree/master/shadow-dom)
+- [wpt/template-element](https://github.com/web-platform-tests/wpt/tree/master/html/semantics/scripting-1/the-template-element)
 
 ## Guides
 
@@ -351,10 +360,6 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [react-shadow](https://github.com/Wildhoney/ReactShadow) - Utilise Shadow DOM in React with all the benefits of style encapsulation.
 - [@riotjs/custom-elements](https://github.com/riot/custom-elements) - Simple API to create vanilla custom elements with Riot.js.
 
-### Benchmarks
-
-- [All the Ways to Make a Web Component](https://webcomponents.dev/blog/all-the-ways-to-make-a-web-component/)
-
 ## Frameworks
 
 ### Interoperability
@@ -434,36 +439,15 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [Web Component Essentials](https://leanpub.com/web-component-essentials) - Book by Cory Rylan, available at Leanpub.
 - [Web Components in Action](https://www.manning.com/books/web-components-in-action) - Book by Ben Farrell, published by Manning.
 
-## Insights
-
-### Podcasts
-
-- [ShopTalk Show, episode 657: David Darnes on Web Components and Design Systems](https://shoptalkshow.com/657/)
-
-### Presentations
-
-- [Mastering Shadow DOM](https://martine.dev/publications/mastering-shadow-dom) by [@Martine_Dowden](https://twitter.com/Martine_Dowden)
-- [Shadow DOM: off the beaten track](https://docs.google.com/presentation/d/1wi74YiTLtLSfgjyccKm5LxYp9k8aeJda0AekWV5mqJI/edit?usp=sharing) by [@serhiikulykov](https://twitter.com/serhiikulykov)
-
-### Talks
+## Talks and Podcasts
 
 - [Better Apps: Delivering Universal UI Patterns as Web Components](https://youtu.be/mtHf7crZZIQ) by [@janmiksovsky](https://twitter.com/janmiksovsky)
 - [Custom Web Shadow Elements, or Whatever…](https://vimeo.com/364370506) by [@aerotwist](https://twitter.com/aerotwist)
+- [Mastering Shadow DOM](https://martine.dev/publications/mastering-shadow-dom) by [@Martine_Dowden](https://twitter.com/Martine_Dowden)
+- [Shadow DOM: off the beaten track](https://docs.google.com/presentation/d/1wi74YiTLtLSfgjyccKm5LxYp9k8aeJda0AekWV5mqJI/edit?usp=sharing) by [@serhiikulykov](https://twitter.com/serhiikulykov)
+- [ShopTalk Show, episode 657: David Darnes on Web Components and Design Systems](https://shoptalkshow.com/657/)
 - [Styling and Theming Web Components](https://youtu.be/FM7ROEVPA4k) by [@justinfagnani](https://twitter.com/justinfagnani)
 - [Web Components at Enterprise Scale](https://youtu.be/iFp-P2UJT_Y) by [@diervo](https://twitter.com/diervo)
-
-## Usage Metrics
-
-- [Chrome Platform Status: `CustomElementRegistryDefine`](https://chromestatus.com/metrics/feature/timeline/popularity/1689)
-- [Chrome Platform Status: `ElementAttachShadow`](https://chromestatus.com/metrics/feature/timeline/popularity/804)
-- [Chrome Platform Status: `HTMLTemplateElement`](https://chromestatus.com/metrics/feature/timeline/popularity/2769)
-
-## Web Platform Tests
-
-- [wpt/css-shadow](https://github.com/web-platform-tests/wpt/tree/master/css/css-shadow/part)
-- [wpt/custom-elements](https://github.com/web-platform-tests/wpt/tree/master/custom-elements)
-- [wpt/shadow-dom](https://github.com/web-platform-tests/wpt/tree/master/shadow-dom)
-- [wpt/template-element](https://github.com/web-platform-tests/wpt/tree/master/html/semantics/scripting-1/the-template-element)
 
 ## Archive
 
