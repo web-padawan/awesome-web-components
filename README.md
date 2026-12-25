@@ -360,7 +360,6 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 ### Interoperability
 
 - [A deep analysis into isomorphic, autonomous cross-framework usage #MicroFrontends](https://itnext.io/a-deep-analysis-into-isomorphic-autonomous-cross-framework-usage-microfrontends-364271dc5fa9)
-- [Advanced Tooling for Web Components](https://css-tricks.com/advanced-tooling-for-web-components/)
 - [Custom Elements Everywhere](https://custom-elements-everywhere.com)
 - [Frankenstein Migration: Framework-Agnostic Approach (Part 1)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-1/)
 - [Frankenstein Migration: Framework-Agnostic Approach (Part 2)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-2/)
@@ -535,6 +534,7 @@ These materials are here for historical reasons only, they are grouped by years,
 - _2019-04-09_ [Beyond the polyfills: how Web Components affect us today?](https://dev.to/webpadawan/beyond-the-polyfills-how-web-components-affect-us-today-3j0a)
 - _2019-04-08_ [A history of the HTML slot element](https://component.kitchen/blog/posts/a-history-of-the-html-slot-element)
 - _2019-03-27_ [Reasons Web Components are perfect for a big company](https://medium.com/@sergicontre/reasons-web-components-are-perfect-for-a-big-company-28790d712ad5)
+- _2019-03-22_ [Advanced Tooling for Web Components](https://css-tricks.com/advanced-tooling-for-web-components/)
 - _2019-03-18_ [An Introduction to Web Components](https://css-tricks.com/an-introduction-to-web-components/)
 - _2019-03-17_ [ING ❤ Web Components](https://dev.to/thepassle/ing--web-components-aef)
 - _2019-02-05_ [Developments in Web Components I’m excited about in 2019](https://medium.com/angular-in-depth/developments-in-web-components-im-excited-about-in-2019-3ae7751c2f64)
