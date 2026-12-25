@@ -5,7 +5,7 @@ A curated list of awesome Web Components resources.
 > **Note**
 > This project was previously named "Web Components the Right Way"
 
-[Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components) — a suite of different technologies allowing you to create reusable custom elements — with their functionality encapsulated away from the rest of your code — and utilize them in your web apps.
+[Web Components](https://developer.mozilla.org/en-US/docs/Web/API/Web_components) — a suite of different technologies allowing you to create reusable custom elements — with their functionality encapsulated away from the rest of your code — and utilize them in your web apps.
 
 ## Contents
 
@@ -59,7 +59,7 @@ A curated list of awesome Web Components resources.
 
 - [Intro to Web Components](https://developer.salesforce.com/blogs/2020/01/intro-to-web-components)
 - [Web Components: From the orbital height](https://javascript.info/webcomponents-intro)
-- [What are browser-native web components?](https://gomakethings.com/what-are-browser-native-web-components/)
+- [What are browser-native web components?](https://gomakethings.com/articles/what-are-browser-native-web-components/)
 - [Why Web Components?](https://fast.design/docs/3.x/resources/why-web-components/)
 
 ## Standards
@@ -69,11 +69,11 @@ A curated list of awesome Web Components resources.
 Custom Elements provide a way for authors to build their own fully-featured DOM elements.
 
 - [Custom elements](https://javascript.info/custom-elements)
-- [Custom Elements v1: Reusable Web Components](https://web.dev/custom-elements-v1/)
+- [Custom Elements v1: Reusable Web Components](https://web.dev/articles/custom-elements-v1)
 - [Handling properties in custom element upgrades](https://nolanlawson.com/2021/08/03/handling-properties-in-custom-element-upgrades/)
 - [HTML Living Standard: Custom elements](https://html.spec.whatwg.org/multipage/custom-elements.html)
 - [MDN - `:state()` CSS pseudo-class](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:state)
-- [MDN - Using Custom Elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements)
+- [MDN - Using Custom Elements](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_custom_elements)
 
 ### Scoped Custom Element Registries
 
@@ -86,17 +86,17 @@ Scoped registries allow different shadow roots to use different definitions for 
 
 Shadow DOM describes a method of combining multiple DOM trees into one hierarchy and how these trees interact with each other within a document, thus enabling better composition of the DOM.
 
-- [A complete guide on shadow DOM and event propagation](https://pm.dartus.fr/blog/a-complete-guide-on-shadow-dom-and-event-propagation/)
+- [A complete guide on shadow DOM and event propagation](https://pm.dartus.fr/posts/2021/shadow-dom-and-event-propagation/)
 - [Constructable stylesheets](https://web.dev/articles/constructable-stylesheets)
 - [DOM Living Standard: Shadow tree](https://dom.spec.whatwg.org/#shadow-trees)
-- [MDN - Using Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_shadow_DOM)
+- [MDN - Using Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_shadow_DOM)
 - [Mind the document.activeElement!](https://dev.to/open-wc/mind-the-document-activeelement-2o9a)
 - [Shadow DOM](https://javascript.info/shadow-dom)
 - [Shadow DOM and events](https://javascript.info/shadow-dom-events)
 - [Shadow DOM in depth](https://github.com/praveenpuglia/shadow-dom-in-depth)
 - [Shadow DOM slots, composition](https://javascript.info/slots-composition)
 - [Shadow DOM styling](https://javascript.info/shadow-dom-style)
-- [Shadow DOM v1: Self-Contained Web Components](https://web.dev/shadowdom-v1/)
+- [Shadow DOM v1: Self-Contained Web Components](https://web.dev/articles/shadowdom-v1)
 - [The Shadow DOM Explained: Achieving True Encapsulation in Web Components](https://medium.com/@rgndunes/the-shadow-dom-explained-achieving-true-encapsulation-in-web-components-e3422f5957cd)
 - [Understanding Slot Updates with Web Components](https://coryrylan.com/blog/understanding-slot-updates-with-web-components)
 - [Web Components: Working With Shadow DOM](https://www.smashingmagazine.com/2025/07/web-components-working-with-shadow-dom/)
@@ -114,9 +114,9 @@ Declarative Shadow DOM allows creating shadow roots directly in HTML, which enab
 `<template>` element is used to declare fragments of HTML that can be cloned and inserted in the document by script.
 
 - [HTML Living Standard: The `template` element](https://html.spec.whatwg.org/multipage/scripting.html#the-template-element)
-- [HTML templates with vanilla JavaScript](https://gomakethings.com/html-templates-with-vanilla-javascript/)
-- [MDN - &lt;template&gt;: The Content Template element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template)
-- [MDN - Using templates and slots](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_templates_and_slots)
+- [HTML templates with vanilla JavaScript](https://gomakethings.com/articles/html-templates-with-vanilla-javascript/)
+- [MDN - &lt;template&gt;: The Content Template element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/template)
+- [MDN - Using templates and slots](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_templates_and_slots)
 - [Template element](https://javascript.info/template-element)
 - [Templating in HTML](https://kittygiraudel.com/2022/09/30/templating-in-html/)
 - [Understanding The Template Element In HTML](https://blog.openreplay.com/understanding-the-template-element-in-html/)
@@ -166,7 +166,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 
 ### Best Practices
 
-- [Custom Element Best Practices](https://web.dev/custom-elements-best-practices/)
+- [Custom Element Best Practices](https://web.dev/articles/custom-elements-best-practices)
 - [Developing Components: Publishing](https://open-wc.org/guides/developing-components/publishing/)
 - [Gold Standard Checklist for Web Components](https://github.com/webcomponents/gold-standard/wiki)
 - [Guidelines for creating web platform compatible components](https://w3ctag.github.io/webcomponents-design-guidelines/)
@@ -196,7 +196,7 @@ Articles about rendering web components on the server, with or without Declarati
 
 - [Cross-Boundary CSS Features for Theming and Layout in Shadow DOM](https://shadow-dom-css.adobe.com/articles/cross-boundary-css-theming-layout-shadow-dom/)
 - [Does shadow DOM improve style performance?](https://nolanlawson.com/2021/08/15/does-shadow-dom-improve-style-performance/)
-- [How Nordhealth uses Custom Properties in Web Components](https://web.dev/custom-properties-web-components/)
+- [How Nordhealth uses Custom Properties in Web Components](https://web.dev/articles/custom-properties-web-components)
 - [Options for styling web components](https://nolanlawson.com/2021/01/03/options-for-styling-web-components/)
 - [Style scoping versus shadow DOM: which is fastest?](https://nolanlawson.com/2022/06/22/style-scoping-versus-shadow-dom-which-is-fastest/)
 - [Styling in the Shadow DOM With CSS Shadow Parts](https://css-tricks.com/styling-in-the-shadow-dom-with-css-shadow-parts/)
@@ -254,7 +254,7 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [Building Custom Elements with Web Components for the 2020 Elections](https://medium.com/stories-from-upstatement/building-custom-elements-with-web-components-for-the-2020-elections-f767ff9e9c6a)
 - [How searching for a bundle-free React led me to web components](https://www.bryanbraun.com/2020/08/31/how-searching-for-a-bundle-free-react-led-me-to-web-components/)
 - [How we chose to build our Design System using StencilJS Web Components](https://medium.com/8451/how-we-chose-to-build-our-design-system-using-stenciljs-web-components-4878c36743c5)
-- [How we use Web Components at GitHub](https://github.blog/2021-05-04-how-we-use-web-components-at-github/)
+- [How we use Web Components at GitHub](https://blog.github.com/engineering/architecture-optimization/how-we-use-web-components-at-github/)
 - [How Web Components Are Used at GitHub and Salesforce](https://thenewstack.io/how-web-components-are-used-at-github-and-salesforce/)
 - [Implementing a Design Language System with Stencil.js](https://medium.com/@Danetag/implementing-a-design-language-system-with-stencil-js-515432918eb5)
 - [ING Open-Sources Lion, Its White-Label Web Component Library – Q&A with Thomas Allmer](https://www.infoq.com/articles/ing-open-sources-lion-web-component/)
@@ -262,10 +262,10 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [Post Mortem: Rewriting AgnosticUI with Lit Web Components](https://blog.master.dev/post-mortem-rewriting-agnosticui-with-lit-web-components/)
 - [The Firefox UI is now built with Web Components](https://briangrinstead.com/blog/firefox-webcomponents/)
 - [Under the hood of MDN's new frontend](https://developer.mozilla.org/en-US/blog/mdn-front-end-deep-dive/)
-- [Using web components to encapsulate CSS and resolve design system conflicts](https://about.gitlab.com/blog/2021/05/03/using-web-components-to-encapsulate-css-and-resolve-design-system-conflicts/)
+- [Using web components to encapsulate CSS and resolve design system conflicts](https://about.gitlab.com/blog/using-web-components-to-encapsulate-css-and-resolve-design-system-conflicts/)
 - [Web Components at Scale at Salesforce: Challenges Encountered, Lessons Learnt](https://www.infoq.com/news/2020/03/web-components-salesforce-lwc/)
 - [Web Development At Scale: Composable Applications With Web Components](https://medium.com/@jarrodek/composable-applications-with-web-components-ebe5158387be)
-- [web.dev engineering blog #1: How we build the site and use Web Components](https://web.dev/how-we-build-webdev-and-use-web-components/)
+- [web.dev engineering blog #1: How we build the site and use Web Components](https://web.dev/articles/how-we-build-webdev-and-use-web-components)
 
 ## Real World
 
@@ -409,7 +409,7 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 
 - [Cypress component tests for Lit](https://dev.to/simonireilly/cypress-component-tests-for-lit-elements-web-components-45oj) - How to run component tests for a Lit web component with Cypress.
 - [Developing Components: Testing](https://open-wc.org/guides/developing-components/testing/) - Using @web/test-runner for testing web components in a real browser.
-- [How To Automate Shadow DOM In Selenium WebDriver](https://www.lambdatest.com/blog/shadow-dom-in-selenium/) - Locating Shadow DOM elements using Selenium WebDriver in a Maven project.
+- [How To Automate Shadow DOM In Selenium WebDriver](https://www.testmuai.com/blog/shadow-dom-in-selenium/) - Locating Shadow DOM elements using Selenium WebDriver in a Maven project.
 - [Open Web Components: Testing](https://open-wc.org/docs/testing/testing-package/) - Opinionated package that combines and configures testing libraries.
 - [shadow-automation-selenium](https://github.com/sukgu/shadow-automation-selenium) - Shadow DOM automation using Selenium.
 - [Test web components with Playwright](https://alexbilson.dev/plants/technology/test-web-components-with-playwright/) - So you’ve created a native web component or two. How do you test them in popular browsers?
@@ -529,7 +529,7 @@ These materials are here for historical reasons only, they are grouped by years,
 - _2018-08-19_ [6 Reasons You Should Use Native Web Components](https://codeburst.io/6-reasons-you-should-use-native-web-components-b45e18e069c2)
 - _2018-07-16_ [The Holy Grail Of Reusable Components: Custom Elements, Shadow DOM, And NPM](https://www.smashingmagazine.com/2018/07/reusable-components-custom-elements-shadow-dom-npm/)
 - _2018-07-06_ [Web Components in 2018](https://www.sitepen.com/blog/web-components-in-2018)
-- _2018-05-23_ [Web Components Introduction: Creating Custom HTML Elements in 2018](https://www.grapecity.com/en/blogs/web-components-introduction-creating-custom-html-elements-2018)
+- _2018-05-23_ [Web Components Introduction: Creating Custom HTML Elements in 2018](https://developer.mescius.com/blogs/web-components-introduction-creating-custom-html-elements-2018)
 - _2018-05-21_ [Create & Publish Web Components With Vue CLI 3](https://vuejsdevelopers.com/2018/05/21/vue-js-web-component/)
 - _2018-04-17_ [Extending Native DOM Elements with Web Components](https://medium.com/revillweb/extending-native-dom-elements-with-web-components-233350c8e86a)
 - _2018-02-09_ [Bringing Order to Web Design Chaos (with Web Components)](https://dev.to/thatjoemoore/bringing-order-to-web-design-chaos--3fhb)
@@ -538,7 +538,7 @@ These materials are here for historical reasons only, they are grouped by years,
 
 - _2017-12-18_ [::part and ::theme, an ::explainer](https://meowni.ca/posts/part-theme-explainer/)
 - _2017-11-20_ [Styling is critical to web component reuse, but may prove difficult in practice](https://component.kitchen/blog/posts/styling-is-critical-to-web-component-reuse-but-may-prove-difficult-in-practice)
-- _2017-10-02_ [The future of accessibility for custom elements](https://robdodson.me/the-future-of-accessibility-for-custom-elements/)
+- _2017-10-02_ [The future of accessibility for custom elements](https://robdodson.me/posts/the-future-of-accessibility-for-custom-elements/)
 - _2017-10-01_ [Web Components: The Long Game](https://infrequently.org/2017/10/web-components-the-long-game/)
 - _2017-08-23_ [Web Components: Just in the Nick of Time (Polymer Summit 2017)](https://youtu.be/y-8Lmg5Gobw)
 - _2017-08-23_ [Using Web Components in Ionic (Polymer Summit 2017)](https://youtu.be/UfD-k7aHkQE)
@@ -552,11 +552,11 @@ These materials are here for historical reasons only, they are grouped by years,
 - _2017-05-04_ [Make a Native Web Component with Custom Elements v1 and Shadow DOM v1](https://bendyworks.com/blog/native-web-components/)
 - _2017-03-16_ [The broken promise of Web Components](https://dmitriid.com/the-broken-promise-of-web-components)
 - _2017-03-16_ [Regarding the broken promise of Web Components](https://robdodson.me/posts/regarding-the-broken-promise-of-web-components/)
-- _2017-01-10_ [Web Components v1 - the next generation](https://web.dev/webcomponents-org/)
+- _2017-01-10_ [Web Components v1 - the next generation](https://web.dev/articles/webcomponents-org)
 
 #### 2016
 
-- [Custom Elements That Work Anywhere](https://robdodson.me/interoperable-custom-elements/)
+- [Custom Elements That Work Anywhere](https://robdodson.me/posts/interoperable-custom-elements/)
 - [Introducing Custom Elements](https://webkit.org/blog/7027/introducing-custom-elements/)
 - [The Case for Custom Elements: Part 1](https://medium.com/dev-channel/the-case-for-custom-elements-part-1-65d807b4b439)
 - [The Case for Custom Elements: Part 2](https://medium.com/dev-channel/the-case-for-custom-elements-part-2-2efe42ce9133)
@@ -582,8 +582,8 @@ These materials are here for historical reasons only, they are grouped by years,
 
 #### 2014
 
-- [A No-Nonsense Guide to Web Components, Part 1: The Specs](http://cbateman.com/blog/a-no-nonsense-guide-to-web-components-part-1-the-specs/)
-- [A No-Nonsense Guide to Web Components, Part 2: Practical Use](http://cbateman.com/blog/a-no-nonsense-guide-to-web-components-part-2-practical-use/)
+- [A No-Nonsense Guide to Web Components, Part 1: The Specs](https://cbateman.com/blog/a-no-nonsense-guide-to-web-components-part-1-the-specs/)
+- [A No-Nonsense Guide to Web Components, Part 2: Practical Use](https://cbateman.com/blog/a-no-nonsense-guide-to-web-components-part-2-practical-use/)
 - [Web Components + Backbone: A Game-Changing Combination](https://youtu.be/dztuKgjk0Bg)
 - [Mozilla and Web Components: Update](https://hacks.mozilla.org/2014/12/mozilla-and-web-components/)
 - [Server-less applications powered by Web Components](https://youtu.be/MdcD1rNkNLE)
@@ -598,7 +598,7 @@ These materials are here for historical reasons only, they are grouped by years,
 - [Multi-device Apps with Web Components](https://youtu.be/kn0y7uugO0Y)
 - [As I Walk Through The Valley Of The Shadow Of DOM](https://youtu.be/nbsWP2cPhhU)
 - [Why Web Components Are Ready For Production](https://www.telerik.com/blogs/web-components-ready-production)
-- [The State of the Componentised Web](https://www.leggetter.co.uk/2014/08/06/state-componentised-web.html)
+- [The State of the Componentised Web](https://www.leggetter.co.uk/blog/state-componentised-web/)
 - [An Addendum to Why Web Components Aren't Ready for Production Yet](https://www.tjvantoll.com/2014/07/18/an-addendum-to-why-web-components-arent-ready-for-production-yet/)
 - [Why Web Components Aren't Ready for Production... Yet](https://www.telerik.com/blogs/web-components-arent-ready-production-yet)
 - [Component Interop With React And Custom Elements](https://addyosmani.com/blog/component-interop-with-react-and-custom-elements/)
@@ -617,7 +617,7 @@ These materials are here for historical reasons only, they are grouped by years,
 - [Web Components and you – dangers to avoid](https://christianheilmann.com/2014/04/18/web-components-and-you-dangers-to-avoid/)
 - [HTML as Custom Elements](https://github.com/domenic/html-as-custom-elements)
 - [The Web's Declarative, Composable Future](https://addyosmani.com/blog/the-webs-declarative-composable-future/)
-- [Using Polymer to Create Web Components](https://code.tutsplus.com/tutorials/using-polymer-to-create-web-components--cms-20475)
+- [Using Polymer to Create Web Components](https://webdesign.tutsplus.com/using-polymer-to-create-web-components--cms-20475t)
 - [The Shadow DOM Diaries](https://gist.github.com/dglazkov/efd2deec54f65aa86f2e)
 - [A Detailed Introduction To Custom Elements](https://www.smashingmagazine.com/2014/03/introduction-to-custom-elements/)
 
@@ -632,17 +632,17 @@ These materials are here for historical reasons only, they are grouped by years,
 - [Web Components Revolution](https://robdodson.github.io/webcomponents-revolution/)
 - [A Guide to Web Components](https://css-tricks.com/modular-future-web-components/)
 - [Return of Inspector Web: Web Components a Year Later](https://vimeo.com/78899868)
-- [Working with Custom Elements](https://web.dev/customelements/)
+- [Working with Custom Elements](https://web.dev/articles/customelements)
 - [Creating Reusable Markup with The HTML Template Element](https://blog.teamtreehouse.com/creating-reusable-markup-with-the-html-template-element)
 - [Working with Shadow DOM](https://blog.teamtreehouse.com/working-with-shadow-dom)
-- [Breaking Development: Web Components](https://www.lukew.com/ff/entry.asp?1752)
+- [Breaking Development: Web Components](https://www.lukew.com/ff/1752/breaking-development-web-components)
 - [Web Components: A Tectonic Shift for Web Development - Google I/O 2013](https://youtu.be/fqULJBBEVQE)
-- [Shadow DOM 101](https://web.dev/shadowdom/)
-- [Shadow DOM 201](https://web.dev/shadowdom-201/)
-- [Shadow DOM 301](https://web.dev/shadowdom-301/)
+- [Shadow DOM 101](https://web.dev/articles/shadowdom)
+- [Shadow DOM 201](https://web.dev/articles/shadowdom-201)
+- [Shadow DOM 301](https://web.dev/articles/shadowdom-301)
 - [Visualizing shadow DOM concepts](https://developer.chrome.com/blog/visualizing-shadow-dom-concepts/)
 - [Web components and the future of web development](https://youtu.be/pb6DsPNdoXk)
-- [HTML's New Template Tag](https://web.dev/webcomponents-template/)
+- [HTML's New Template Tag](https://web.dev/articles/webcomponents-template)
 
 #### 2012
 
