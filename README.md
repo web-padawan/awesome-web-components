@@ -36,7 +36,6 @@ A curated list of awesome Web Components resources.
   - [Class Based](#class-based)
   - [Functional](#functional)
   - [Integrations](#integrations)
-  - [Benchmarks](#benchmarks)
 - [Frameworks](#frameworks)
   - [Interoperability](#interoperability)
   - [Angular](#angular)
@@ -360,10 +359,6 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [preact-custom-element](https://github.com/preactjs/preact-custom-element) - Generate/register a custom element from a preact component.
 - [react-shadow](https://github.com/Wildhoney/ReactShadow) - Utilise Shadow DOM in React with all the benefits of style encapsulation.
 - [@riotjs/custom-elements](https://github.com/riot/custom-elements) - Simple API to create vanilla custom elements with Riot.js.
-
-### Benchmarks
-
-- [All the Ways to Make a Web Component](https://webcomponents.dev/blog/all-the-ways-to-make-a-web-component/)
 
 ## Frameworks
 
