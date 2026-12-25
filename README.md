@@ -18,6 +18,8 @@ A curated list of awesome Web Components resources.
   - [HTML Templates](#html-templates)
   - [CSS Shadow Parts](#css-shadow-parts)
   - [Form Associated Custom Elements](#form-associated-custom-elements)
+  - [Usage Metrics](#usage-metrics)
+  - [Web Platform Tests](#web-platform-tests)
 - [Guides](#guides)
   - [Accessibility](#accessibility)
   - [Best Practices](#best-practices)
@@ -48,8 +50,6 @@ A curated list of awesome Web Components resources.
   - [Tools](#tools)
 - [Books](#books)
 - [Talks and Podcasts](#talks-and-podcasts)
-- [Usage Metrics](#usage-metrics)
-- [Web Platform Tests](#web-platform-tests)
 - [Archive](#archive)
   - [Polyfills](#polyfills)
   - [History](#history)
@@ -138,6 +138,19 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Form-Associated Custom Elements in Practice](https://blog.master.dev/form-associated-custom-elements-in-practice/)
 - [Form-Associated Custom Elements: Web Components That Belong in a Form](https://dev.to/grimicorn/form-associated-custom-elements-web-components-that-belong-in-a-form-19kd)
 - [HTML Living Standard: Creating a form-associated custom element](https://html.spec.whatwg.org/dev/custom-elements.html#custom-elements-face-example)
+
+### Usage Metrics
+
+- [Chrome Platform Status: `CustomElementRegistryDefine`](https://chromestatus.com/metrics/feature/timeline/popularity/1689)
+- [Chrome Platform Status: `ElementAttachShadow`](https://chromestatus.com/metrics/feature/timeline/popularity/804)
+- [Chrome Platform Status: `HTMLTemplateElement`](https://chromestatus.com/metrics/feature/timeline/popularity/2769)
+
+### Web Platform Tests
+
+- [wpt/css-shadow](https://github.com/web-platform-tests/wpt/tree/master/css/css-shadow/part)
+- [wpt/custom-elements](https://github.com/web-platform-tests/wpt/tree/master/custom-elements)
+- [wpt/shadow-dom](https://github.com/web-platform-tests/wpt/tree/master/shadow-dom)
+- [wpt/template-element](https://github.com/web-platform-tests/wpt/tree/master/html/semantics/scripting-1/the-template-element)
 
 ## Guides
 
@@ -440,19 +453,6 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [ShopTalk Show, episode 657: David Darnes on Web Components and Design Systems](https://shoptalkshow.com/657/)
 - [Styling and Theming Web Components](https://youtu.be/FM7ROEVPA4k) by [@justinfagnani](https://twitter.com/justinfagnani)
 - [Web Components at Enterprise Scale](https://youtu.be/iFp-P2UJT_Y) by [@diervo](https://twitter.com/diervo)
-
-## Usage Metrics
-
-- [Chrome Platform Status: `CustomElementRegistryDefine`](https://chromestatus.com/metrics/feature/timeline/popularity/1689)
-- [Chrome Platform Status: `ElementAttachShadow`](https://chromestatus.com/metrics/feature/timeline/popularity/804)
-- [Chrome Platform Status: `HTMLTemplateElement`](https://chromestatus.com/metrics/feature/timeline/popularity/2769)
-
-## Web Platform Tests
-
-- [wpt/css-shadow](https://github.com/web-platform-tests/wpt/tree/master/css/css-shadow/part)
-- [wpt/custom-elements](https://github.com/web-platform-tests/wpt/tree/master/custom-elements)
-- [wpt/shadow-dom](https://github.com/web-platform-tests/wpt/tree/master/shadow-dom)
-- [wpt/template-element](https://github.com/web-platform-tests/wpt/tree/master/html/semantics/scripting-1/the-template-element)
 
 ## Archive
 
