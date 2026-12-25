@@ -12,7 +12,9 @@ A curated list of awesome Web Components resources.
 - [Introduction](#introduction)
 - [Standards](#standards)
   - [Custom Elements](#custom-elements)
+  - [Scoped Custom Element Registries](#scoped-custom-element-registries)
   - [Shadow DOM](#shadow-dom)
+  - [Declarative Shadow DOM](#declarative-shadow-dom)
   - [HTML Templates](#html-templates)
   - [CSS Shadow Parts](#css-shadow-parts)
   - [Form Associated Custom Elements](#form-associated-custom-elements)
@@ -80,13 +82,22 @@ Custom Elements provide a way for authors to build their own fully-featured DOM 
 - [Custom Elements v1: Reusable Web Components](https://web.dev/custom-elements-v1/)
 - [Handling properties in custom element upgrades](https://nolanlawson.com/2021/08/03/handling-properties-in-custom-element-upgrades/)
 - [HTML Living Standard: Custom elements](https://html.spec.whatwg.org/multipage/custom-elements.html)
+- [MDN - `:state()` CSS pseudo-class](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:state)
 - [MDN - Using Custom Elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements)
+
+### Scoped Custom Element Registries
+
+Scoped registries allow different shadow roots to use different definitions for the same custom element name.
+
+- [Make custom elements behave with scoped registries](https://developer.chrome.com/blog/scoped-registries)
+- [MDN - CustomElementRegistry() constructor](https://developer.mozilla.org/en-US/docs/Web/API/CustomElementRegistry/CustomElementRegistry)
 
 ### Shadow DOM
 
 Shadow DOM describes a method of combining multiple DOM trees into one hierarchy and how these trees interact with each other within a document, thus enabling better composition of the DOM.
 
 - [A complete guide on shadow DOM and event propagation](https://pm.dartus.fr/blog/a-complete-guide-on-shadow-dom-and-event-propagation/)
+- [Constructable stylesheets](https://web.dev/articles/constructable-stylesheets)
 - [DOM Living Standard: Shadow tree](https://dom.spec.whatwg.org/#shadow-trees)
 - [MDN - Using Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_shadow_DOM)
 - [Mind the document.activeElement!](https://dev.to/open-wc/mind-the-document-activeelement-2o9a)
@@ -100,6 +111,13 @@ Shadow DOM describes a method of combining multiple DOM trees into one hierarchy
 - [Understanding Slot Updates with Web Components](https://coryrylan.com/blog/understanding-slot-updates-with-web-components)
 - [Web Components: Working With Shadow DOM](https://www.smashingmagazine.com/2025/07/web-components-working-with-shadow-dom/)
 - [What is the Shadow DOM?](https://bitsofco.de/what-is-the-shadow-dom/)
+
+### Declarative Shadow DOM
+
+Declarative Shadow DOM allows creating shadow roots directly in HTML, which enables server-side rendering of web components.
+
+- [Declarative Shadow DOM](https://web.dev/articles/declarative-shadow-dom) by web.dev
+- [Declarative Shadow DOM](https://webkit.org/blog/13851/declarative-shadow-dom/) by WebKit
 
 ### HTML Templates
 
@@ -141,6 +159,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [How Shadow DOM and accessibility are in conflict](https://alice.pages.igalia.com/blog/how-shadow-dom-and-accessibility-are-in-conflict/)
 - [How to Make Accessible Web Components — a Brief Guide](https://www.sitepoint.com/accessible-web-components/)
 - [Managing focus in the shadow DOM](https://nolanlawson.com/2021/02/13/managing-focus-in-the-shadow-dom/)
+- [Reference Target for Cross-Root ARIA](https://github.com/WICG/webcomponents/blob/gh-pages/proposals/reference-target-explainer.md)
 - [Shadow DOM Focus Delegation: Getting delegatesFocus Right](https://blog.master.dev/shadow-dom-focus-delegation-getting-delegatesfocus-right/)
 - [The future of accessibility for custom elements](https://robdodson.me/the-future-of-accessibility-for-custom-elements/)
 - [The Guide to Accessible Web Components](https://www.erikkroes.nl/blog/accessibility/the-guide-to-accessible-web-components-draft/)
