@@ -114,14 +114,12 @@ Declarative Shadow DOM allows creating shadow roots directly in HTML, which enab
 
 `<template>` element is used to declare fragments of HTML that can be cloned and inserted in the document by script.
 
-- [Crafting Reusable HTML Templates](https://css-tricks.com/crafting-reusable-html-templates/)
 - [HTML Living Standard: The `template` element](https://html.spec.whatwg.org/multipage/scripting.html#the-template-element)
 - [HTML templates with vanilla JavaScript](https://gomakethings.com/html-templates-with-vanilla-javascript/)
 - [MDN - &lt;template&gt;: The Content Template element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template)
 - [MDN - Using templates and slots](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_templates_and_slots)
 - [Template element](https://javascript.info/template-element)
 - [Templating in HTML](https://kittygiraudel.com/2022/09/30/templating-in-html/)
-- [The HTML5 template element](https://dev.to/ahferroin7/the-html5-template-element-26b6)
 - [Understanding The Template Element In HTML](https://blog.openreplay.com/understanding-the-template-element-in-html/)
 
 ### CSS Shadow Parts
@@ -203,18 +201,12 @@ Articles about rendering web components on the server, with or without Declarati
 - [How Nordhealth uses Custom Properties in Web Components](https://web.dev/custom-properties-web-components/)
 - [Options for styling web components](https://nolanlawson.com/2021/01/03/options-for-styling-web-components/)
 - [Style scoping versus shadow DOM: which is fastest?](https://nolanlawson.com/2022/06/22/style-scoping-versus-shadow-dom-which-is-fastest/)
-- [Styling a Web Component](https://css-tricks.com/styling-a-web-component/)
 - [Styling in the Shadow DOM With CSS Shadow Parts](https://css-tricks.com/styling-in-the-shadow-dom-with-css-shadow-parts/)
-- [Thinking Through Styling Options for Web Components](https://css-tricks.com/thinking-through-styling-options-for-web-components/)
 - [Web Component Pseudo-Classes and Pseudo-Elements are Easier Than You Think](https://css-tricks.com/web-component-pseudo-classes-and-pseudo-elements/)
-- [Web Standards Meet User-Land: Using CSS-in-JS to Style Custom Elements](https://css-tricks.com/web-standards-meet-user-land-using-css-in-js-to-style-custom-elements/)
 
 ### Tutorials
 
-- [Build a Story Web Component with LitElement](https://dev.to/straversi/build-a-story-web-component-with-litelement-e59)
-- [Creating a Custom Element from Scratch](https://css-tricks.com/creating-a-custom-element-from-scratch/)
 - [Creating a Reusable Avatar Web Component](https://marcoslooten.com/blog/creating-a-reusable-avatar-web-component/)
-- [Encapsulating Style and Structure with Shadow DOM](https://css-tricks.com/encapsulating-style-and-structure-with-shadow-dom/)
 - [From Web Component to Lit Element](https://codelabs.developers.google.com/codelabs/the-lit-path)
 - [HowTo Components – `<howto-checkbox>`](https://web.dev/articles/components-howto-checkbox)
 - [HowTo Components – `<howto-tabs>`](https://web.dev/articles/components-howto-tabs)
@@ -228,7 +220,6 @@ Articles about rendering web components on the server, with or without Declarati
 - [Web Components 101: Lit Framework](https://coderpad.io/blog/development/web-components-101-lit-framework/)
 - [Web Components: basics](https://open-wc.org/codelabs/basics/web-components.html#0)
 - [Web Components: from zero to hero](https://dev.to/thepassle/web-components-from-zero-to-hero-4n4m)
-- [Where to begin building Web Components? - The Basics](https://dev.to/alangdm/where-to-begin-building-web-components-the-basics-3b78)
 
 ### Examples
 
@@ -427,11 +418,9 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [Cypress component tests for Lit](https://dev.to/simonireilly/cypress-component-tests-for-lit-elements-web-components-45oj) - How to run component tests for a Lit web component with Cypress.
 - [Developing Components: Testing](https://open-wc.org/guides/developing-components/testing/) - Using @web/test-runner for testing web components in a real browser.
 - [How To Automate Shadow DOM In Selenium WebDriver](https://www.lambdatest.com/blog/shadow-dom-in-selenium/) - Locating Shadow DOM elements using Selenium WebDriver in a Maven project.
-- [Native Automation support for Shadow DOM](https://staleelement.medium.com/native-automation-support-for-shadow-dom-with-webdriverio-and-cypress-chapter-3-26249a589f5e) - Shadow DOM and open-source testing frameworks.
 - [Open Web Components: Testing](https://open-wc.org/docs/testing/testing-package/) - Opinionated package that combines and configures testing libraries.
 - [shadow-automation-selenium](https://github.com/sukgu/shadow-automation-selenium) - Shadow DOM automation using Selenium.
 - [Test web components with Playwright](https://alexbilson.dev/plants/technology/test-web-components-with-playwright/) - So you’ve created a native web component or two. How do you test them in popular browsers?
-- [W3C Webdriver conquering automation of Shadow DOM](https://staleelement.medium.com/w3c-webdriver-conquering-automation-of-shadow-dom-chapter-2-d92c7fe9e74c) - Shadow DOM tree and its interaction with the W3C Webdriver.
 
 ### Tools
 
