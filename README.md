@@ -137,7 +137,6 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 
 - [CSS Shadow Parts Module Level 1](https://www.w3.org/TR/css-shadow-parts-1/)
 - [CSS shadow parts](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Shadow_parts)
-- [web-platform-tests](https://github.com/web-platform-tests/wpt/tree/master/css/css-shadow/part)
 
 ### Form Associated Custom Elements
 
