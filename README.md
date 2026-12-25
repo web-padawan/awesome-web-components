@@ -23,6 +23,7 @@ A curated list of awesome Web Components resources.
 - [Guides](#guides)
   - [Accessibility](#accessibility)
   - [Best Practices](#best-practices)
+  - [Server-Side Rendering](#server-side-rendering)
   - [Styling](#styling)
   - [Tutorials](#tutorials)
   - [Examples](#examples)
@@ -182,6 +183,17 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Supporting both automatic and manual registration of custom elements](https://component.kitchen/blog/posts/supporting-both-automatic-and-manual-registration-of-custom-elements)
 - [Who doesn't love some slots?](https://dev.to/westbrook/who-doesnt-love-some-s-3de0)
 - [Your Content in Shadow DOM Portals](https://dev.to/westbrook/your-content-in-shadow-dom-portals-3cdb)
+
+### Server-Side Rendering
+
+Articles about rendering web components on the server, with or without Declarative Shadow DOM.
+
+- [Isomorphic Web Components](https://jakelazaroff.com/words/isomorphic-web-components/)
+- [Running Lit SSR in Web Awesome](https://www.konnorrogers.com/posts/2024/running-lit-ssr-in-web-awesome)
+- [Server-first Web Components with DSD, HTMX, and Islands](https://tympanus.net/codrops/2024/08/20/server-first-web-components-with-dsd-htmx-and-islands/)
+- [Streaming HTML out of order without JavaScript](https://lamplightdev.com/blog/2024/01/10/streaming-html-out-of-order-without-javascript/)
+- [The Quest for SSR with Web Components: A Stencil Developer's Journey](https://ionic.io/blog/the-quest-for-ssr-with-web-components-a-stencil-developers-journey)
+- [Web Components and SSR - 2024 Edition](https://dev.to/stuffbreaker/web-components-and-ssr-2024-edition-1nel)
 
 ### Styling
 
@@ -384,7 +396,6 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 
 - [React 19 and Web Component Examples](https://blog.master.dev/react-19-and-web-component-examples/)
 - [React Docs: Custom HTML elements](https://react.dev/reference/react-dom/components#custom-html-elements)
-- [The Quest for SSR with Web Components: A Stencil Developer's Journey](https://ionic.io/blog/the-quest-for-ssr-with-web-components-a-stencil-developers-journey)
 
 ### Vue
 
