@@ -392,9 +392,8 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 
 ### Svelte
 
-- [How to Create a Web Component in Svelte](https://dev.to/silvio/how-to-create-a-web-components-in-svelte-2g4j)
+- [How to build Web Components with Svelte](https://mainmatter.com/blog/2025/06/25/web-components-with-svelte/)
 - [Svelte Custom Element API](https://svelte.dev/docs/svelte/custom-elements)
-- [Svelte Web Component — 5.4KB](https://itnext.io/svelte-web-component-5-4kb-4afe46590d99)
 
 ## Ecosystem
 
