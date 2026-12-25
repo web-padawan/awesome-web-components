@@ -21,16 +21,13 @@ A curated list of awesome Web Components resources.
 - [Guides](#guides)
   - [Accessibility](#accessibility)
   - [Best Practices](#best-practices)
-  - [Usage Patterns](#usage-patterns)
-  - [Codelabs](#codelabs)
+  - [Styling](#styling)
+  - [Tutorials](#tutorials)
   - [Examples](#examples)
 - [Articles](#articles)
-  - [Architecture](#architecture)
-  - [Interoperability](#interoperability)
   - [Advocacy](#advocacy)
-  - [Styling](#styling)
-- [Real World](#real-world)
   - [Case Studies](#case-studies)
+- [Real World](#real-world)
   - [Component Libraries](#component-libraries)
   - [Design Systems](#design-systems)
 - [Libraries](#libraries)
@@ -39,6 +36,7 @@ A curated list of awesome Web Components resources.
   - [Integrations](#integrations)
   - [Benchmarks](#benchmarks)
 - [Frameworks](#frameworks)
+  - [Interoperability](#interoperability)
   - [Angular](#angular)
   - [React](#react)
   - [Vue](#vue)
@@ -49,7 +47,6 @@ A curated list of awesome Web Components resources.
   - [Testing Solutions](#testing-solutions)
   - [Tools](#tools)
 - [Books](#books)
-- [Tutorials](#tutorials)
 - [Insights](#insights)
   - [Podcasts](#podcasts)
   - [Presentations](#presentations)
@@ -139,6 +136,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 
 ### Form Associated Custom Elements
 
+- [Creating Custom Form Controls with ElementInternals](https://css-tricks.com/creating-custom-form-controls-with-elementinternals/)
 - [ElementInternals and Form-Associated Custom Elements](https://webkit.org/blog/13711/elementinternals-and-form-associated-custom-elements/)
 - [Form-Associated Custom Elements in Practice](https://blog.master.dev/form-associated-custom-elements-in-practice/)
 - [Form-Associated Custom Elements: Web Components That Belong in a Form](https://dev.to/grimicorn/form-associated-custom-elements-web-components-that-belong-in-a-form-19kd)
@@ -165,21 +163,37 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Developing Components: Publishing](https://open-wc.org/guides/developing-components/publishing/)
 - [Gold Standard Checklist for Web Components](https://github.com/webcomponents/gold-standard/wiki)
 - [Guidelines for creating web platform compatible components](https://w3ctag.github.io/webcomponents-design-guidelines/)
-- [How to Publish Web Components to NPM](https://justinfagnani.com/2019/11/01/how-to-publish-web-components-to-npm/)
-- [Open Web Components Recommendations](https://open-wc.org)
-
-### Usage Patterns
-
 - [Handy Custom Elements' Patterns](https://gist.github.com/WebReflection/ec9f6687842aa385477c4afca625bbf4)
+- [Hiding internal framework methods and properties from web component APIs](https://component.kitchen/blog/posts/hiding-internal-framework-methods-and-properties-from-web-component-apis)
+- [How to deliver Custom Elements](https://medium.com/@WebReflection/how-to-deliver-custom-elements-702fae32d25c)
+- [How to Publish Web Components to NPM](https://justinfagnani.com/2019/11/01/how-to-publish-web-components-to-npm/)
+- [Making Web Components for Different Contexts](https://css-tricks.com/making-web-components-for-different-contexts/)
 - [Managing event listeners in custom elements](https://knowler.dev/blog/managing-event-listeners-in-custom-elements)
+- [Open Web Components Recommendations](https://open-wc.org)
+- [Supporting both automatic and manual registration of custom elements](https://component.kitchen/blog/posts/supporting-both-automatic-and-manual-registration-of-custom-elements)
 - [Who doesn't love some slots?](https://dev.to/westbrook/who-doesnt-love-some-s-3de0)
 - [Your Content in Shadow DOM Portals](https://dev.to/westbrook/your-content-in-shadow-dom-portals-3cdb)
 
-### Codelabs
+### Styling
+
+- [Cross-Boundary CSS Features for Theming and Layout in Shadow DOM](https://shadow-dom-css.adobe.com/articles/cross-boundary-css-theming-layout-shadow-dom/)
+- [Does shadow DOM improve style performance?](https://nolanlawson.com/2021/08/15/does-shadow-dom-improve-style-performance/)
+- [Eschewing Shadow DOM](https://every-layout.dev/blog/eschewing-shadow-dom/)
+- [How Nordhealth uses Custom Properties in Web Components](https://web.dev/custom-properties-web-components/)
+- [Options for styling web components](https://nolanlawson.com/2021/01/03/options-for-styling-web-components/)
+- [Style scoping versus shadow DOM: which is fastest?](https://nolanlawson.com/2022/06/22/style-scoping-versus-shadow-dom-which-is-fastest/)
+- [Styling a Web Component](https://css-tricks.com/styling-a-web-component/)
+- [Styling in the Shadow DOM With CSS Shadow Parts](https://css-tricks.com/styling-in-the-shadow-dom-with-css-shadow-parts/)
+- [Thinking Through Styling Options for Web Components](https://css-tricks.com/thinking-through-styling-options-for-web-components/)
+- [Web Component Pseudo-Classes and Pseudo-Elements are Easier Than You Think](https://css-tricks.com/web-component-pseudo-classes-and-pseudo-elements/)
+- [Web Standards Meet User-Land: Using CSS-in-JS to Style Custom Elements](https://css-tricks.com/web-standards-meet-user-land-using-css-in-js-to-style-custom-elements/)
+
+### Tutorials
 
 - [Build a Story Web Component with LitElement](https://dev.to/straversi/build-a-story-web-component-with-litelement-e59)
-- [Building Custom Elements with Web Components for the 2020 Elections](https://medium.com/stories-from-upstatement/building-custom-elements-with-web-components-for-the-2020-elections-f767ff9e9c6a)
-- [Creating Custom Form Controls with ElementInternals](https://css-tricks.com/creating-custom-form-controls-with-elementinternals/)
+- [Creating a Custom Element from Scratch](https://css-tricks.com/creating-a-custom-element-from-scratch/)
+- [Creating a Reusable Avatar Web Component](https://marcoslooten.com/blog/creating-a-reusable-avatar-web-component/)
+- [Encapsulating Style and Structure with Shadow DOM](https://css-tricks.com/encapsulating-style-and-structure-with-shadow-dom/)
 - [From Web Component to Lit Element](https://codelabs.developers.google.com/codelabs/the-lit-path)
 - [HowTo Components – `<howto-checkbox>`](https://web.dev/articles/components-howto-checkbox)
 - [HowTo Components – `<howto-tabs>`](https://web.dev/articles/components-howto-tabs)
@@ -187,7 +201,13 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Lit: basics](https://open-wc.org/codelabs/basics/lit-html.html#0)
 - [Lit for React Developers](https://codelabs.developers.google.com/codelabs/lit-2-for-react-devs#0)
 - [Lit: intermediate](https://open-wc.org/codelabs/intermediate/lit-html.html#0)
+- [The Missing Link for Web Components](https://blog.master.dev/the-missing-link-for-web-components/)
+- [Using Modern Web Components](https://coryrylan.com/blog/using-modern-web-components)
+- [Using Web Components in WordPress is Easier Than You Think](https://css-tricks.com/using-web-components-in-wordpress-is-easier-than-you-think/)
+- [Web Components 101: Lit Framework](https://coderpad.io/blog/development/web-components-101-lit-framework/)
 - [Web Components: basics](https://open-wc.org/codelabs/basics/web-components.html#0)
+- [Web Components: from zero to hero](https://dev.to/thepassle/web-components-from-zero-to-hero-4n4m)
+- [Where to begin building Web Components? - The Basics](https://dev.to/alangdm/where-to-begin-building-web-components-the-basics-3b78)
 
 ### Examples
 
@@ -197,25 +217,6 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [web-components-examples](https://github.com/mdn/web-components-examples) - Series of web components examples, related to the MDN web components documentation.
 
 ## Articles
-
-### Architecture
-
-- [A deep analysis into isomorphic, autonomous cross-framework usage #MicroFrontends](https://itnext.io/a-deep-analysis-into-isomorphic-autonomous-cross-framework-usage-microfrontends-364271dc5fa9)
-- [Frankenstein Migration: Framework-Agnostic Approach (Part 1)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-1/)
-- [Frankenstein Migration: Framework-Agnostic Approach (Part 2)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-2/)
-- [Generating Config driven Dynamic Forms using Web Components](https://codeburst.io/generating-config-driven-dynamic-forms-using-web-components-7c8d400f7f2e)
-- [Hiding internal framework methods and properties from web component APIs](https://component.kitchen/blog/posts/hiding-internal-framework-methods-and-properties-from-web-component-apis)
-- [How to deliver Custom Elements](https://medium.com/@WebReflection/how-to-deliver-custom-elements-702fae32d25c)
-- [Making Web Components for Different Contexts](https://css-tricks.com/making-web-components-for-different-contexts/)
-- [Supporting both automatic and manual registration of custom elements](https://component.kitchen/blog/posts/supporting-both-automatic-and-manual-registration-of-custom-elements)
-
-### Interoperability
-
-- [Advanced Tooling for Web Components](https://css-tricks.com/advanced-tooling-for-web-components/)
-- [Custom Elements Everywhere](https://custom-elements-everywhere.com)
-- [JavaScript frameworks, meet Web Components](https://www.voorhoede.nl/en/blog/javascript-frameworks-meet-web-components/)
-- [Web Components aren't a framework replacement - they're better than that](https://lamplightdev.com/blog/2020/01/18/web-components-arent-a-framework-replacement-theyre-better-than-that/)
-- [Web Components: Seamlessly interoperable](https://medium.com/@sergicontre/web-components-seamlessly-interoperable-82efd6989ca4)
 
 ### Advocacy
 
@@ -238,24 +239,9 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [You might not need shadow DOM](https://www.hjorthhansen.dev/you-might-not-need-shadow-dom/)
 - [Custom elements, shadow DOM and implicit form submission](https://www.hjorthhansen.dev/shadow-dom-and-forms/)
 
-### Styling
-
-- [Cross-Boundary CSS Features for Theming and Layout in Shadow DOM](https://shadow-dom-css.adobe.com/articles/cross-boundary-css-theming-layout-shadow-dom/)
-- [Does shadow DOM improve style performance?](https://nolanlawson.com/2021/08/15/does-shadow-dom-improve-style-performance/)
-- [Eschewing Shadow DOM](https://every-layout.dev/blog/eschewing-shadow-dom/)
-- [How Nordhealth uses Custom Properties in Web Components](https://web.dev/custom-properties-web-components/)
-- [Options for styling web components](https://nolanlawson.com/2021/01/03/options-for-styling-web-components/)
-- [Style scoping versus shadow DOM: which is fastest?](https://nolanlawson.com/2022/06/22/style-scoping-versus-shadow-dom-which-is-fastest/)
-- [Styling a Web Component](https://css-tricks.com/styling-a-web-component/)
-- [Styling in the Shadow DOM With CSS Shadow Parts](https://css-tricks.com/styling-in-the-shadow-dom-with-css-shadow-parts/)
-- [Thinking Through Styling Options for Web Components](https://css-tricks.com/thinking-through-styling-options-for-web-components/)
-- [Web Component Pseudo-Classes and Pseudo-Elements are Easier Than You Think](https://css-tricks.com/web-component-pseudo-classes-and-pseudo-elements/)
-- [Web Standards Meet User-Land: Using CSS-in-JS to Style Custom Elements](https://css-tricks.com/web-standards-meet-user-land-using-css-in-js-to-style-custom-elements/)
-
-## Real World
-
 ### Case Studies
 
+- [Building Custom Elements with Web Components for the 2020 Elections](https://medium.com/stories-from-upstatement/building-custom-elements-with-web-components-for-the-2020-elections-f767ff9e9c6a)
 - [How searching for a bundle-free React led me to web components](https://www.bryanbraun.com/2020/08/31/how-searching-for-a-bundle-free-react-led-me-to-web-components/)
 - [How we chose to build our Design System using StencilJS Web Components](https://medium.com/8451/how-we-chose-to-build-our-design-system-using-stenciljs-web-components-4878c36743c5)
 - [How we use Web Components at GitHub](https://github.blog/2021-05-04-how-we-use-web-components-at-github/)
@@ -270,6 +256,8 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [Web Components at Scale at Salesforce: Challenges Encountered, Lessons Learnt](https://www.infoq.com/news/2020/03/web-components-salesforce-lwc/)
 - [Web Development At Scale: Composable Applications With Web Components](https://medium.com/@jarrodek/composable-applications-with-web-components-ebe5158387be)
 - [web.dev engineering blog #1: How we build the site and use Web Components](https://web.dev/how-we-build-webdev-and-use-web-components/)
+
+## Real World
 
 ### Component Libraries
 
@@ -369,6 +357,15 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 
 ## Frameworks
 
+### Interoperability
+
+- [A deep analysis into isomorphic, autonomous cross-framework usage #MicroFrontends](https://itnext.io/a-deep-analysis-into-isomorphic-autonomous-cross-framework-usage-microfrontends-364271dc5fa9)
+- [Custom Elements Everywhere](https://custom-elements-everywhere.com)
+- [Frankenstein Migration: Framework-Agnostic Approach (Part 1)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-1/)
+- [Frankenstein Migration: Framework-Agnostic Approach (Part 2)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-2/)
+- [Generating Config driven Dynamic Forms using Web Components](https://codeburst.io/generating-config-driven-dynamic-forms-using-web-components-7c8d400f7f2e)
+- [JavaScript frameworks, meet Web Components](https://www.voorhoede.nl/en/blog/javascript-frameworks-meet-web-components/)
+
 ### Angular
 
 - [Angular Elements Overview](https://angular.dev/guide/elements)
@@ -436,18 +433,6 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [Web Component Development with Modern Libraries and Tooling](https://www.manning.com/books/web-component-development-with-modern-libraries-and-tooling) - Book by Mark Volkmann, available at Manning early access program.
 - [Web Component Essentials](https://leanpub.com/web-component-essentials) - Book by Cory Rylan, available at Leanpub.
 - [Web Components in Action](https://www.manning.com/books/web-components-in-action) - Book by Ben Farrell, published by Manning.
-
-## Tutorials
-
-- [Creating a Custom Element from Scratch](https://css-tricks.com/creating-a-custom-element-from-scratch/)
-- [Creating a Reusable Avatar Web Component](https://marcoslooten.com/blog/creating-a-reusable-avatar-web-component/)
-- [Encapsulating Style and Structure with Shadow DOM](https://css-tricks.com/encapsulating-style-and-structure-with-shadow-dom/)
-- [The Missing Link for Web Components](https://blog.master.dev/the-missing-link-for-web-components/)
-- [Using Modern Web Components](https://coryrylan.com/blog/using-modern-web-components)
-- [Using Web Components in WordPress is Easier Than You Think](https://css-tricks.com/using-web-components-in-wordpress-is-easier-than-you-think/)
-- [Web Components 101: Lit Framework](https://coderpad.io/blog/development/web-components-101-lit-framework/)
-- [Web Components: from zero to hero](https://dev.to/thepassle/web-components-from-zero-to-hero-4n4m)
-- [Where to begin building Web Components? - The Basics](https://dev.to/alangdm/where-to-begin-building-web-components-the-basics-3b78)
 
 ## Insights
 
@@ -522,6 +507,7 @@ These materials are here for historical reasons only, they are grouped by years,
 - _2020-04-17_ [The Perks Of Web Components](https://www.thinktecture.com/web-components/web-components-perks/)
 - _2020-01-31_ [Modernizing Large Frontends with Web Components](https://speakerdeck.com/samjulien/modernizing-large-frontends-with-web-components) by [@samjulien](https://twitter.com/samjulien)
 - _2020-01-21_ [There’s No Need To Hate Web Components](https://www.dannymoerkerke.com/blog/theres-no-need-to-hate-web-components/)
+- _2020-01-18_ [Web Components aren't a framework replacement - they're better than that](https://lamplightdev.com/blog/2020/01/18/web-components-arent-a-framework-replacement-theyre-better-than-that/)
 - _2020-01-07_ [CSS Shadow Parts are coming!](https://dev.to/webpadawan/css-shadow-parts-are-coming-mi5)
 
 #### 2019
@@ -543,10 +529,12 @@ These materials are here for historical reasons only, they are grouped by years,
 - _2019-06-20_ [Why I don't use web components](https://dev.to/richharris/why-i-don-t-use-web-components-2cia)
 - _2019-06-13_ [Web Components can do that?!](https://slides.com/vogloblinsky/web-components-can-do-that) by [@vogloblinsky](https://twitter.com/vogloblinsky)
 - _2019-04-16_ [The Web Components journey: wrong ways, lacking parts and promising paths](https://dev.to/webpadawan/the-journey-of-web-components-wrong-ways-lacking-parts-and-promising-paths-1d5a)
+- _2019-04-15_ [Web Components: Seamlessly interoperable](https://medium.com/@sergicontre/web-components-seamlessly-interoperable-82efd6989ca4)
 - _2019-04-10_ [Frontend Architecture for Scalable Design Systems](https://speakerdeck.com/sghoweri/frontend-architecture-for-scalable-design-systems) by [@salem_cobalt](https://twitter.com/salem_cobalt)
 - _2019-04-09_ [Beyond the polyfills: how Web Components affect us today?](https://dev.to/webpadawan/beyond-the-polyfills-how-web-components-affect-us-today-3j0a)
 - _2019-04-08_ [A history of the HTML slot element](https://component.kitchen/blog/posts/a-history-of-the-html-slot-element)
 - _2019-03-27_ [Reasons Web Components are perfect for a big company](https://medium.com/@sergicontre/reasons-web-components-are-perfect-for-a-big-company-28790d712ad5)
+- _2019-03-22_ [Advanced Tooling for Web Components](https://css-tricks.com/advanced-tooling-for-web-components/)
 - _2019-03-18_ [An Introduction to Web Components](https://css-tricks.com/an-introduction-to-web-components/)
 - _2019-03-17_ [ING ❤ Web Components](https://dev.to/thepassle/ing--web-components-aef)
 - _2019-02-05_ [Developments in Web Components I’m excited about in 2019](https://medium.com/angular-in-depth/developments-in-web-components-im-excited-about-in-2019-3ae7751c2f64)
