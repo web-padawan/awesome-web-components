@@ -23,6 +23,7 @@ A curated list of awesome Web Components resources.
 - [Guides](#guides)
   - [Accessibility](#accessibility)
   - [Best Practices](#best-practices)
+  - [Server-Side Rendering](#server-side-rendering)
   - [Styling](#styling)
   - [Tutorials](#tutorials)
   - [Examples](#examples)
@@ -182,6 +183,17 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Supporting both automatic and manual registration of custom elements](https://component.kitchen/blog/posts/supporting-both-automatic-and-manual-registration-of-custom-elements)
 - [Who doesn't love some slots?](https://dev.to/westbrook/who-doesnt-love-some-s-3de0)
 - [Your Content in Shadow DOM Portals](https://dev.to/westbrook/your-content-in-shadow-dom-portals-3cdb)
+
+### Server-Side Rendering
+
+Articles about rendering web components on the server, with or without Declarative Shadow DOM.
+
+- [Isomorphic Web Components](https://jakelazaroff.com/words/isomorphic-web-components/)
+- [Running Lit SSR in Web Awesome](https://www.konnorrogers.com/posts/2024/running-lit-ssr-in-web-awesome)
+- [Server-first Web Components with DSD, HTMX, and Islands](https://tympanus.net/codrops/2024/08/20/server-first-web-components-with-dsd-htmx-and-islands/)
+- [Streaming HTML out of order without JavaScript](https://lamplightdev.com/blog/2024/01/10/streaming-html-out-of-order-without-javascript/)
+- [The Quest for SSR with Web Components: A Stencil Developer's Journey](https://ionic.io/blog/the-quest-for-ssr-with-web-components-a-stencil-developers-journey)
+- [Web Components and SSR - 2024 Edition](https://dev.to/stuffbreaker/web-components-and-ssr-2024-edition-1nel)
 
 ### Styling
 
@@ -364,7 +376,6 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 
 ### Interoperability
 
-- [A deep analysis into isomorphic, autonomous cross-framework usage #MicroFrontends](https://itnext.io/a-deep-analysis-into-isomorphic-autonomous-cross-framework-usage-microfrontends-364271dc5fa9)
 - [Custom Elements Everywhere](https://custom-elements-everywhere.com)
 - [Frankenstein Migration: Framework-Agnostic Approach (Part 1)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-1/)
 - [Frankenstein Migration: Framework-Agnostic Approach (Part 2)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-2/)
@@ -382,21 +393,17 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 
 ### React
 
-- [3 Approaches to Integrate React with Custom Elements](https://css-tricks.com/3-approaches-to-integrate-react-with-custom-elements/)
-- [Building Interoperable Web Components That Even Work With React](https://css-tricks.com/building-interoperable-web-components-react/)
-- [How to use Web Components in React](https://www.robinwieruch.de/react-web-components)
-- [Rendering React Components With Custom Elements](https://guillaumebriday.fr/rendering-react-components-with-custom-elements)
-- [Using Web Components With Next (or Any SSR Framework)](https://css-tricks.com/using-web-components-with-next-or-any-ssr-framework/)
+- [React 19 and Web Component Examples](https://blog.master.dev/react-19-and-web-component-examples/)
+- [React Docs: Custom HTML elements](https://react.dev/reference/react-dom/components#custom-html-elements)
 
 ### Vue
 
-- [Using Web Components in Vue](https://coryrylan.com/blog/using-web-components-in-vue)
+- [Vue and Web Components](https://vuejs.org/guide/extras/web-components.html)
 
 ### Svelte
 
-- [How to Create a Web Component in Svelte](https://dev.to/silvio/how-to-create-a-web-components-in-svelte-2g4j)
+- [How to build Web Components with Svelte](https://mainmatter.com/blog/2025/06/25/web-components-with-svelte/)
 - [Svelte Custom Element API](https://svelte.dev/docs/svelte/custom-elements)
-- [Svelte Web Component — 5.4KB](https://itnext.io/svelte-web-component-5-4kb-4afe46590d99)
 
 ## Ecosystem
 
@@ -489,6 +496,7 @@ These materials are here for historical reasons only, they are grouped by years,
 - _2020-05-13_ [The Flaws Of Web Components (And Possible Solutions)](https://www.thinktecture.com/web-components/web-components-flaws/)
 - _2020-04-21_ [Shipping Web Components in 2020](https://dev.to/joe8bit/shipping-web-components-in-2020-2h54)
 - _2020-04-17_ [The Perks Of Web Components](https://www.thinktecture.com/web-components/web-components-perks/)
+- _2020-03-17_ [A deep analysis into isomorphic, autonomous cross-framework usage #MicroFrontends](https://itnext.io/a-deep-analysis-into-isomorphic-autonomous-cross-framework-usage-microfrontends-364271dc5fa9)
 - _2020-01-31_ [Modernizing Large Frontends with Web Components](https://speakerdeck.com/samjulien/modernizing-large-frontends-with-web-components) by [@samjulien](https://twitter.com/samjulien)
 - _2020-01-21_ [There’s No Need To Hate Web Components](https://www.dannymoerkerke.com/blog/theres-no-need-to-hate-web-components/)
 - _2020-01-18_ [Web Components aren't a framework replacement - they're better than that](https://lamplightdev.com/blog/2020/01/18/web-components-arent-a-framework-replacement-theyre-better-than-that/)
