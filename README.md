@@ -21,7 +21,7 @@ A curated list of awesome Web Components resources.
 - [Guides](#guides)
   - [Accessibility](#accessibility)
   - [Best Practices](#best-practices)
-  - [Codelabs](#codelabs)
+  - [Tutorials](#tutorials)
   - [Examples](#examples)
 - [Articles](#articles)
   - [Architecture](#architecture)
@@ -48,7 +48,6 @@ A curated list of awesome Web Components resources.
   - [Testing Solutions](#testing-solutions)
   - [Tools](#tools)
 - [Books](#books)
-- [Tutorials](#tutorials)
 - [Insights](#insights)
   - [Podcasts](#podcasts)
   - [Presentations](#presentations)
@@ -138,6 +137,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 
 ### Form Associated Custom Elements
 
+- [Creating Custom Form Controls with ElementInternals](https://css-tricks.com/creating-custom-form-controls-with-elementinternals/)
 - [ElementInternals and Form-Associated Custom Elements](https://webkit.org/blog/13711/elementinternals-and-form-associated-custom-elements/)
 - [Form-Associated Custom Elements in Practice](https://blog.master.dev/form-associated-custom-elements-in-practice/)
 - [Form-Associated Custom Elements: Web Components That Belong in a Form](https://dev.to/grimicorn/form-associated-custom-elements-web-components-that-belong-in-a-form-19kd)
@@ -175,11 +175,12 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Who doesn't love some slots?](https://dev.to/westbrook/who-doesnt-love-some-s-3de0)
 - [Your Content in Shadow DOM Portals](https://dev.to/westbrook/your-content-in-shadow-dom-portals-3cdb)
 
-### Codelabs
+### Tutorials
 
 - [Build a Story Web Component with LitElement](https://dev.to/straversi/build-a-story-web-component-with-litelement-e59)
-- [Building Custom Elements with Web Components for the 2020 Elections](https://medium.com/stories-from-upstatement/building-custom-elements-with-web-components-for-the-2020-elections-f767ff9e9c6a)
-- [Creating Custom Form Controls with ElementInternals](https://css-tricks.com/creating-custom-form-controls-with-elementinternals/)
+- [Creating a Custom Element from Scratch](https://css-tricks.com/creating-a-custom-element-from-scratch/)
+- [Creating a Reusable Avatar Web Component](https://marcoslooten.com/blog/creating-a-reusable-avatar-web-component/)
+- [Encapsulating Style and Structure with Shadow DOM](https://css-tricks.com/encapsulating-style-and-structure-with-shadow-dom/)
 - [From Web Component to Lit Element](https://codelabs.developers.google.com/codelabs/the-lit-path)
 - [HowTo Components – `<howto-checkbox>`](https://web.dev/articles/components-howto-checkbox)
 - [HowTo Components – `<howto-tabs>`](https://web.dev/articles/components-howto-tabs)
@@ -187,7 +188,13 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Lit: basics](https://open-wc.org/codelabs/basics/lit-html.html#0)
 - [Lit for React Developers](https://codelabs.developers.google.com/codelabs/lit-2-for-react-devs#0)
 - [Lit: intermediate](https://open-wc.org/codelabs/intermediate/lit-html.html#0)
+- [The Missing Link for Web Components](https://blog.master.dev/the-missing-link-for-web-components/)
+- [Using Modern Web Components](https://coryrylan.com/blog/using-modern-web-components)
+- [Using Web Components in WordPress is Easier Than You Think](https://css-tricks.com/using-web-components-in-wordpress-is-easier-than-you-think/)
+- [Web Components 101: Lit Framework](https://coderpad.io/blog/development/web-components-101-lit-framework/)
 - [Web Components: basics](https://open-wc.org/codelabs/basics/web-components.html#0)
+- [Web Components: from zero to hero](https://dev.to/thepassle/web-components-from-zero-to-hero-4n4m)
+- [Where to begin building Web Components? - The Basics](https://dev.to/alangdm/where-to-begin-building-web-components-the-basics-3b78)
 
 ### Examples
 
@@ -252,6 +259,7 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 
 ### Case Studies
 
+- [Building Custom Elements with Web Components for the 2020 Elections](https://medium.com/stories-from-upstatement/building-custom-elements-with-web-components-for-the-2020-elections-f767ff9e9c6a)
 - [How searching for a bundle-free React led me to web components](https://www.bryanbraun.com/2020/08/31/how-searching-for-a-bundle-free-react-led-me-to-web-components/)
 - [How we chose to build our Design System using StencilJS Web Components](https://medium.com/8451/how-we-chose-to-build-our-design-system-using-stenciljs-web-components-4878c36743c5)
 - [How we use Web Components at GitHub](https://github.blog/2021-05-04-how-we-use-web-components-at-github/)
@@ -432,18 +440,6 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [Web Component Development with Modern Libraries and Tooling](https://www.manning.com/books/web-component-development-with-modern-libraries-and-tooling) - Book by Mark Volkmann, available at Manning early access program.
 - [Web Component Essentials](https://leanpub.com/web-component-essentials) - Book by Cory Rylan, available at Leanpub.
 - [Web Components in Action](https://www.manning.com/books/web-components-in-action) - Book by Ben Farrell, published by Manning.
-
-## Tutorials
-
-- [Creating a Custom Element from Scratch](https://css-tricks.com/creating-a-custom-element-from-scratch/)
-- [Creating a Reusable Avatar Web Component](https://marcoslooten.com/blog/creating-a-reusable-avatar-web-component/)
-- [Encapsulating Style and Structure with Shadow DOM](https://css-tricks.com/encapsulating-style-and-structure-with-shadow-dom/)
-- [The Missing Link for Web Components](https://blog.master.dev/the-missing-link-for-web-components/)
-- [Using Modern Web Components](https://coryrylan.com/blog/using-modern-web-components)
-- [Using Web Components in WordPress is Easier Than You Think](https://css-tricks.com/using-web-components-in-wordpress-is-easier-than-you-think/)
-- [Web Components 101: Lit Framework](https://coderpad.io/blog/development/web-components-101-lit-framework/)
-- [Web Components: from zero to hero](https://dev.to/thepassle/web-components-from-zero-to-hero-4n4m)
-- [Where to begin building Web Components? - The Basics](https://dev.to/alangdm/where-to-begin-building-web-components-the-basics-3b78)
 
 ## Insights
 
