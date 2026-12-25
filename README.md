@@ -55,7 +55,7 @@ A curated list of awesome Web Components resources.
   - [Presentations](#presentations)
   - [Talks](#talks)
 - [Usage Metrics](#usage-metrics)
-- [Web Platform Tests](#web-platform-tests)
+  - [Web Platform Tests](#web-platform-tests)
 - [Miscellaneous](#miscellaneous)
 - [Archive](#archive)
   - [Polyfills](#polyfills)
@@ -400,7 +400,7 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 
 ## Ecosystem
 
-## Meta Frameworks
+### Meta Frameworks
 
 - [AMP](https://github.com/ampproject/amphtml) - Web component framework to easily create user-first experiences for the web.
 - [Enhance](https://enhance.dev/docs/) - Web standards-based HTML framework for building lightweight web applications.
