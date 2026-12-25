@@ -30,7 +30,6 @@ A curated list of awesome Web Components resources.
   - [Styling](#styling)
 - [Real World](#real-world)
   - [Case Studies](#case-studies)
-  - [Components](#components)
   - [Component Libraries](#component-libraries)
   - [Design Systems](#design-systems)
   - [Use Cases](#use-cases)
@@ -233,7 +232,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [The Failed Criticism of Web Components](https://www.dannymoerkerke.com/blog/the-failed-criticism-of-web-components/)
 - [The failed promise of Web Components](https://lea.verou.me/blog/2020/09/the-failed-promise-of-web-components/)
 - [The Flaws Of Web Components (And Possible Solutions)](https://www.thinktecture.com/web-components/web-components-flaws/)
-- [The Perks Of Web Components](https://www.thinktecture.com/web-components/web-components-perks/")
+- [The Perks Of Web Components](https://www.thinktecture.com/web-components/web-components-perks/)
 - [There’s No Need To Hate Web Components](https://www.dannymoerkerke.com/blog/theres-no-need-to-hate-web-components/)
 - [Why I don't use web components](https://dev.to/richharris/why-i-don-t-use-web-components-2cia)
 - [The Web Components journey: wrong ways, lacking parts and promising paths](https://dev.to/webpadawan/the-journey-of-web-components-wrong-ways-lacking-parts-and-promising-paths-1d5a)
@@ -279,36 +278,6 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Web Components at Scale at Salesforce: Challenges Encountered, Lessons Learnt](https://www.infoq.com/news/2020/03/web-components-salesforce-lwc/)
 - [Web Development At Scale: Composable Applications With Web Components](https://medium.com/@jarrodek/composable-applications-with-web-components-ebe5158387be)
 - [web.dev engineering blog #1: How we build the site and use Web Components](https://web.dev/how-we-build-webdev-and-use-web-components/)
-
-### Components
-
-- [`<active-table>`](https://github.com/OvidijusParsiunas/active-table) - Editable table web component.
-- [`<api-viewer>`](https://github.com/web-padawan/api-viewer-element) - API documentation and live playground for Web Components.
-- [`<aura-router>`](https://github.com/aura-ui/router) - HTML-first client-side router web component.
-- [`<chess-board>`](https://github.com/justinfagnani/chessboard-element) - Standalone chess board web component.
-- [`<css-doodle>`](https://github.com/css-doodle/css-doodle) - Web component for drawing patterns with CSS.
-- [`<dark-mode-toggle>`](https://github.com/GoogleChromeLabs/dark-mode-toggle) - Custom element that allows to create a dark mode toggle or switch.
-- [`<deep-chat>`](https://github.com/OvidijusParsiunas/deep-chat) - Web component for chat with AI capabilities.
-- [`<emoji-picker>`](https://github.com/nolanlawson/emoji-picker-element) - Lightweight emoji picker, distributed as a web component.
-- [`<fg-modal>`](https://github.com/filamentgroup/fg-modal) - Accessible modal dialog web component.
-- [`<file-viewer>`](https://github.com/avipunes/file-viewer) - Web component built with Svelte to view files.
-- [`<json-viewer>`](https://github.com/alenaksu/json-viewer) - Web component to visualize JSON data in a tree view.
-- [`<lite-youtube>`](https://github.com/paulirish/lite-youtube-embed) - Lite YouTube embed with a focus on visual performance.
-- [`<midi-player>`](https://github.com/cifkao/html-midi-player) - MIDI file player and visualizer web components.
-- [`<model-viewer>`](https://github.com/google/model-viewer) - Web component for rendering interactive 3D models.
-- [`<notectl-editor>`](https://github.com/Samyssmile/notectl) - Modern rich text editor with plugin architecture, immutable state, and zero-config framework-agnostic deployment.
-- [`<pdfjs-viewer-element>`](https://github.com/alekswebnet/pdfjs-viewer-element) - Custom element that embeds PDF.js default viewer.
-- [`<phantom-ui>`](https://github.com/Aejkatappaja/phantom-ui) - Skeleton loader that measures your real DOM to render matching shimmer placeholders.
-- [`<player-x>`](https://github.com/playerxo/playerx) - Media player web component.
-- [`<progressive-image>`](https://github.com/andreruffert/progressive-image-element) - Custom element to progressively enhance image placeholders.
-- [`<qr-code>`](https://github.com/bitjson/qr-code) – Web component for rendering customizable, animate-able, SVG-based QR codes.
-- [`<range-slider>`](https://github.com/andreruffert/range-slider-element) - Accessible range slider custom element with keyboard support.
-- [`<rapi-doc>`](https://github.com/mrin9/RapiDoc) - Web component for creating documentation from OpenAPI Specification.
-- [`<shader-doodle>`](https://github.com/halvves/shader-doodle) - Web component for writing and rendering shaders.
-- [`<theme-switch>`](https://github.com/mahozad/theme-switch) - Animated toggle button to switch between light, dark, and system theme.
-- [`<trix-editor>`](https://github.com/basecamp/trix) - Rich text editor custom element for everyday writing.
-- [`<vime-player>`](https://github.com/vime-js/vime) - Customizable, extensible, accessible and framework agnostic media player.
-- [`<web-vitals>`](https://github.com/stefanjudis/web-vitals-element) - Bring [web vitals](https://github.com/GoogleChrome/web-vitals) quickly into your page using custom elements.
 
 ### Component Libraries
 
