@@ -182,8 +182,8 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Building Custom Elements with Web Components for the 2020 Elections](https://medium.com/stories-from-upstatement/building-custom-elements-with-web-components-for-the-2020-elections-f767ff9e9c6a)
 - [Creating Custom Form Controls with ElementInternals](https://css-tricks.com/creating-custom-form-controls-with-elementinternals/)
 - [From Web Component to Lit Element](https://codelabs.developers.google.com/codelabs/the-lit-path)
-- [HowTo Components –`<howto-checkbox>`](https://web.dev/components-howto-checkbox/)
-- [HowTo Components –`<howto-tabs>`](https://web.dev/components-howto-tabs/)
+- [HowTo Components – `<howto-checkbox>`](https://web.dev/components-howto-checkbox/)
+- [HowTo Components – `<howto-tabs>`](https://web.dev/components-howto-tabs/)
 - [HowTo Components – `<howto-tooltip>`](https://web.dev/components-howto-tooltip/)
 - [Lit: basics](https://open-wc.org/codelabs/basics/lit-html.html#0)
 - [Lit for React Developers](https://codelabs.developers.google.com/codelabs/lit-2-for-react-devs#0)
@@ -274,7 +274,7 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 
 ### Component Libraries
 
-- [AgnosticUI](https://github.com/AgnosticUI/agnosticui) - A CLI-based UI component library that copies Lit web components directly into your project. Full React and Vue wrappers for native framework experience.
+- [AgnosticUI](https://github.com/AgnosticUI/agnosticui) - CLI-based UI component library that copies Lit web components directly into your project. Full React and Vue wrappers for native framework experience.
 - [Apollo Elements](https://github.com/apollo-elements/apollo-elements) - Custom elements for using Apollo GraphQL with various web components libraries.
 - [AWC UI](https://github.com/awc-ui/core) - Material Design 3 component library built with Stencil and shipped as custom elements.
 - [Blackstone UI](https://github.com/kjantzer/bui) - Web components for creating interfaces by Blackstone Publishing.
@@ -291,7 +291,7 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [LDRS](https://github.com/GriffinJohnston/ldrs) - Lightweight, customizable loading animations/spinners.
 - [Lion Web Components](https://github.com/ing-bank/lion) - Set of highly performant, accessible and flexible Web Components.
 - [Lume](https://github.com/lume/lume) - Custom elements for 3D graphics. Built with Three.js for WebGL/WebGPU rendering, and Solid.js for reactivity and templating.
-- [Mutation testing elements](https://github.com/stryker-mutator/mutation-testing-elements) - A schema for mutation testing results with the web components to visualize it.
+- [Mutation testing elements](https://github.com/stryker-mutator/mutation-testing-elements) - Schema for mutation testing results with web components to visualize them.
 - [Nightingale](https://github.com/ebi-webcomponents/nightingale) - Data visualisation web components for the life sciences.
 - [Nuxeo Elements](https://github.com/nuxeo/nuxeo-elements) - Components for building web applications with Nuxeo using Web Components.
 - [PlayCanvas Web Components](https://github.com/playcanvas/web-components) - Custom elements for building 3D interactive web apps with the PlayCanvas Engine.
@@ -320,19 +320,19 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [Lyne Components](https://github.com/sbb-design-systems/lyne-components) - Building blocks of the Lyne Design System are based on Web Components.
 - [Material Web Components](https://github.com/material-components/material-web) - Material Design implemented as Web Components.
 - [Momentum UI Web Components](https://github.com/momentum-design/momentum-ui/tree/main/web-components) - Set of UI components based on Momentum Design.
-- [Nessie Design System](https://design.ns.nl) - Web components  by NS Dutch Railways for consumer (external) applications.
+- [Nessie Design System](https://design.ns.nl) - Web components by NS Dutch Railways for consumer (external) applications.
 - [Nord](https://nordhealth.design) - Nordhealth’s design system for products, digital experiences and brand.
 - [Nucleus design system](https://britishgas.design/introduction/) - Standardised set of reusable components for British Gas.
 - [NVIDIA Elements](https://github.com/nvidia/elements) - The Design Language and UI Agent Harness for AI/ML Factories, Robotics, and Autonomous Vehicles.
 - [PatternFly Elements](https://github.com/patternfly/patternfly-elements) - Collection of flexible and lightweight Web Components based on the Unified Design Kit.
 - [Pharos Design System](https://github.com/ithaka/pharos) - JSTOR's design system to create cohesive, supportive, and beautiful experiences.
-- [PIE Design System](https://pie.design) - Just Eat Takeaway.com’s global design system
+- [PIE Design System](https://pie.design) - Just Eat Takeaway.com’s global design system.
 - [Polaris web components](https://shopify.dev/docs/api/app-home/latest/web-components) - Native UI elements that follow Shopify's design system.
 - [Porsche Design System](https://designsystem.porsche.com/v4/) - Toolkit for creating web applications based on Web Components.
 - [Red Hat Design System](https://github.com/RedHat-UX/red-hat-design-system) - Web components for building uniform experiences with the Red Hat brand.
 - [Siemens iX Web Components](https://github.com/siemens/ix/tree/main/packages/core) - Web Components implementing Siemens iX design system.
 - [Spectrum Web Components](https://github.com/adobe/spectrum-web-components) - Adobe Spectrum design language implementation built with Web Components.
-- [Tractie — NS Design System](https://tractie.ns.nl) -  Web components by NS Dutch Railways for employee internal applications.
+- [Tractie — NS Design System](https://tractie.ns.nl) - Web components by NS Dutch Railways for employee internal applications.
 - [UI5 Web Components](https://github.com/UI5/webcomponents) - Set of reusable UI elements implementing SAP Fiori Design Guidelines.
 
 ## Libraries
@@ -343,7 +343,7 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [element-js](https://github.com/webtides/element-js) - Simple and lightweight base classes for web components with a beautiful API.
 - [FAST Element](https://github.com/microsoft/fast/tree/main/packages/fast-element) - Lightweight library for building performant, memory-efficient, standards-compliant Web Components.
 - [Joist](https://github.com/joist-framework/joist) - Set of small libraries designed to add the bare minimum to web components to make you productive.
-- [Lightning Web Components](https://github.com/salesforce/lwc) - blazing fast, enterprise-grade Web Components foundation.
+- [Lightning Web Components](https://github.com/salesforce/lwc) - Enterprise-grade Web Components foundation.
 - [Lit](https://lit.dev) - Simple library for building fast, lightweight web components.
 - [Lume Element](https://github.com/lume/element) - Write custom elements with reactivity and templating powered by Solid.js signals and effects.
 - [Omi](https://github.com/Tencent/omi) - Next generation web framework in 4kb JavaScript (Web Components + JSX + Proxy + Store + Path Updating).
@@ -435,8 +435,8 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 ## Books
 
 - [Web Component Development with Modern Libraries and Tooling](https://www.manning.com/books/web-component-development-with-modern-libraries-and-tooling) - Book by Mark Volkmann, available at Manning early access program.
-- [Web Component Essentials](https://leanpub.com/web-component-essentials) - Book by Cory Rylan, early preview edition available at Leanpub.
-- [Web Components in Action](https://www.manning.com/books/web-components-in-action) - Book by Ben Farrell, available at Manning early release program.
+- [Web Component Essentials](https://leanpub.com/web-component-essentials) - Book by Cory Rylan, available at Leanpub.
+- [Web Components in Action](https://www.manning.com/books/web-components-in-action) - Book by Ben Farrell, published by Manning.
 
 ## Tutorials
 
@@ -490,7 +490,7 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 
 ### Polyfills
 
-Modern browsers supports web components standards without any of the polyfills listed below.
+Modern browsers support web components standards without any of the polyfills listed below.
 The only notable exception is that customized built-in elements are rejected by WebKit (Safari).
 
 #### Custom Elements polyfills
@@ -511,7 +511,7 @@ The only notable exception is that customized built-in elements are rejected by 
 #### HTML Templates polyfills
 
 - [@webcomponents/template](https://github.com/webcomponents/polyfills/tree/master/packages/template) - Minimal polyfill for `<template>`.
-- [@ungap/import-node](https://github.com/ungap/import-node) - An `importNode` polyfill for IE11 by [ungap project](https://ungap.github.io).
+- [@ungap/import-node](https://github.com/ungap/import-node) - Polyfill for `importNode` in IE11 by [ungap project](https://ungap.github.io).
 
 ### History
 
