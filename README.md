@@ -26,8 +26,8 @@ A curated list of awesome Web Components resources.
   - [Examples](#examples)
 - [Articles](#articles)
   - [Advocacy](#advocacy)
-- [Real World](#real-world)
   - [Case Studies](#case-studies)
+- [Real World](#real-world)
   - [Component Libraries](#component-libraries)
   - [Design Systems](#design-systems)
 - [Libraries](#libraries)
@@ -239,8 +239,6 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [You might not need shadow DOM](https://www.hjorthhansen.dev/you-might-not-need-shadow-dom/)
 - [Custom elements, shadow DOM and implicit form submission](https://www.hjorthhansen.dev/shadow-dom-and-forms/)
 
-## Real World
-
 ### Case Studies
 
 - [Building Custom Elements with Web Components for the 2020 Elections](https://medium.com/stories-from-upstatement/building-custom-elements-with-web-components-for-the-2020-elections-f767ff9e9c6a)
@@ -258,6 +256,8 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [Web Components at Scale at Salesforce: Challenges Encountered, Lessons Learnt](https://www.infoq.com/news/2020/03/web-components-salesforce-lwc/)
 - [Web Development At Scale: Composable Applications With Web Components](https://medium.com/@jarrodek/composable-applications-with-web-components-ebe5158387be)
 - [web.dev engineering blog #1: How we build the site and use Web Components](https://web.dev/how-we-build-webdev-and-use-web-components/)
+
+## Real World
 
 ### Component Libraries
 
