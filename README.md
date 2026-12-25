@@ -233,7 +233,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [The Failed Criticism of Web Components](https://www.dannymoerkerke.com/blog/the-failed-criticism-of-web-components/)
 - [The failed promise of Web Components](https://lea.verou.me/blog/2020/09/the-failed-promise-of-web-components/)
 - [The Flaws Of Web Components (And Possible Solutions)](https://www.thinktecture.com/web-components/web-components-flaws/)
-- [The Perks Of Web Components](https://www.thinktecture.com/web-components/web-components-perks/")
+- [The Perks Of Web Components](https://www.thinktecture.com/web-components/web-components-perks/)
 - [There’s No Need To Hate Web Components](https://www.dannymoerkerke.com/blog/theres-no-need-to-hate-web-components/)
 - [Why I don't use web components](https://dev.to/richharris/why-i-don-t-use-web-components-2cia)
 - [The Web Components journey: wrong ways, lacking parts and promising paths](https://dev.to/webpadawan/the-journey-of-web-components-wrong-ways-lacking-parts-and-promising-paths-1d5a)
