@@ -384,6 +384,7 @@ Web Components can be used [with any framework](https://custom-elements-everywhe
 ### Meta Frameworks
 
 - [AMP](https://github.com/ampproject/amphtml) - Web component framework to easily create user-first experiences for the web.
+- [EHTML](https://github.com/Guseyn/EHTML) - Library of custom elements for data loading, templating, forms, and web sockets in HTML.
 - [Enhance](https://enhance.dev/docs/) - Web standards-based HTML framework for building lightweight web applications.
 - [Gemkit](https://github.com/mantou132/gem/tree/main/packages/gemkit) - Full-stack Web Components framework built on Gem and Rsbuild.
 - [Rocket](https://rocket.modern-web.dev) - Modern web setup for static sites with a sprinkle of JavaScript.
