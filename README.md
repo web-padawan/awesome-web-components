@@ -27,8 +27,7 @@ A curated list of awesome Web Components resources.
 - [Articles](#articles)
   - [Architecture](#architecture)
   - [Interoperability](#interoperability)
-  - [Opinions](#opinions)
-  - [Limitations](#limitations)
+  - [Advocacy](#advocacy)
   - [Styling](#styling)
 - [Real World](#real-world)
   - [Case Studies](#case-studies)
@@ -220,7 +219,9 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Web Components aren't a framework replacement - they're better than that](https://lamplightdev.com/blog/2020/01/18/web-components-arent-a-framework-replacement-theyre-better-than-that/)
 - [Web Components: Seamlessly interoperable](https://medium.com/@sergicontre/web-components-seamlessly-interoperable-82efd6989ca4)
 
-### Opinions
+### Advocacy
+
+Opinionated articles and debates about the strengths and limitations of Web Components, with the newest listed first.
 
 - [Liskov's Gun: The parallel evolution of React and Web Components](https://www.baldurbjarnason.com/2024/liskovs-gun/)
 - [Web Components are not Framework Components — and That’s Okay](https://lea.verou.me/blog/2024/wcs-vs-frameworks/)
@@ -237,13 +238,10 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Misadventures in web components](https://www.falldowngoboone.com/blog/misadventures-in-web-components/)
 - [What happened to web components?](https://blog.logrocket.com/what-happened-to-web-components/)
 - [The Flaws Of Web Components (And Possible Solutions)](https://www.thinktecture.com/web-components/web-components-flaws/)
+- [You might not need shadow DOM](https://www.hjorthhansen.dev/you-might-not-need-shadow-dom/)
 - [The Perks Of Web Components](https://www.thinktecture.com/web-components/web-components-perks/)
 - [There’s No Need To Hate Web Components](https://www.dannymoerkerke.com/blog/theres-no-need-to-hate-web-components/)
-
-### Limitations
-
 - [Custom elements, shadow DOM and implicit form submission](https://www.hjorthhansen.dev/shadow-dom-and-forms/)
-- [You might not need shadow DOM](https://www.hjorthhansen.dev/you-might-not-need-shadow-dom/)
 
 ### Styling
 
