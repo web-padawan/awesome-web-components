@@ -25,8 +25,6 @@ A curated list of awesome Web Components resources.
   - [Tutorials](#tutorials)
   - [Examples](#examples)
 - [Articles](#articles)
-  - [Architecture](#architecture)
-  - [Interoperability](#interoperability)
   - [Advocacy](#advocacy)
 - [Real World](#real-world)
   - [Case Studies](#case-studies)
@@ -38,6 +36,7 @@ A curated list of awesome Web Components resources.
   - [Integrations](#integrations)
   - [Benchmarks](#benchmarks)
 - [Frameworks](#frameworks)
+  - [Interoperability](#interoperability)
   - [Angular](#angular)
   - [React](#react)
   - [Vue](#vue)
@@ -219,21 +218,6 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 
 ## Articles
 
-### Architecture
-
-- [A deep analysis into isomorphic, autonomous cross-framework usage #MicroFrontends](https://itnext.io/a-deep-analysis-into-isomorphic-autonomous-cross-framework-usage-microfrontends-364271dc5fa9)
-- [Frankenstein Migration: Framework-Agnostic Approach (Part 1)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-1/)
-- [Frankenstein Migration: Framework-Agnostic Approach (Part 2)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-2/)
-- [Generating Config driven Dynamic Forms using Web Components](https://codeburst.io/generating-config-driven-dynamic-forms-using-web-components-7c8d400f7f2e)
-
-### Interoperability
-
-- [Advanced Tooling for Web Components](https://css-tricks.com/advanced-tooling-for-web-components/)
-- [Custom Elements Everywhere](https://custom-elements-everywhere.com)
-- [JavaScript frameworks, meet Web Components](https://www.voorhoede.nl/en/blog/javascript-frameworks-meet-web-components/)
-- [Web Components aren't a framework replacement - they're better than that](https://lamplightdev.com/blog/2020/01/18/web-components-arent-a-framework-replacement-theyre-better-than-that/)
-- [Web Components: Seamlessly interoperable](https://medium.com/@sergicontre/web-components-seamlessly-interoperable-82efd6989ca4)
-
 ### Advocacy
 
 Opinionated articles and debates about the strengths and limitations of Web Components, with the newest listed first.
@@ -372,6 +356,17 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [All the Ways to Make a Web Component](https://webcomponents.dev/blog/all-the-ways-to-make-a-web-component/)
 
 ## Frameworks
+
+### Interoperability
+
+- [A deep analysis into isomorphic, autonomous cross-framework usage #MicroFrontends](https://itnext.io/a-deep-analysis-into-isomorphic-autonomous-cross-framework-usage-microfrontends-364271dc5fa9)
+- [Advanced Tooling for Web Components](https://css-tricks.com/advanced-tooling-for-web-components/)
+- [Custom Elements Everywhere](https://custom-elements-everywhere.com)
+- [Frankenstein Migration: Framework-Agnostic Approach (Part 1)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-1/)
+- [Frankenstein Migration: Framework-Agnostic Approach (Part 2)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-2/)
+- [Generating Config driven Dynamic Forms using Web Components](https://codeburst.io/generating-config-driven-dynamic-forms-using-web-components-7c8d400f7f2e)
+- [JavaScript frameworks, meet Web Components](https://www.voorhoede.nl/en/blog/javascript-frameworks-meet-web-components/)
+- [Web Components: Seamlessly interoperable](https://medium.com/@sergicontre/web-components-seamlessly-interoperable-82efd6989ca4)
 
 ### Angular
 
@@ -514,6 +509,7 @@ These materials are here for historical reasons only, they are grouped by years,
 - _2020-04-17_ [The Perks Of Web Components](https://www.thinktecture.com/web-components/web-components-perks/)
 - _2020-01-31_ [Modernizing Large Frontends with Web Components](https://speakerdeck.com/samjulien/modernizing-large-frontends-with-web-components) by [@samjulien](https://twitter.com/samjulien)
 - _2020-01-21_ [There’s No Need To Hate Web Components](https://www.dannymoerkerke.com/blog/theres-no-need-to-hate-web-components/)
+- _2020-01-18_ [Web Components aren't a framework replacement - they're better than that](https://lamplightdev.com/blog/2020/01/18/web-components-arent-a-framework-replacement-theyre-better-than-that/)
 - _2020-01-07_ [CSS Shadow Parts are coming!](https://dev.to/webpadawan/css-shadow-parts-are-coming-mi5)
 
 #### 2019
