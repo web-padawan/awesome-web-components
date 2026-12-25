@@ -274,7 +274,7 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 
 ### Component Libraries
 
-- [AgnosticUI](https://github.com/AgnosticUI/agnosticui) - CLI-based UI component library that copies Lit web components directly into your project. Full React and Vue wrappers for native framework experience.
+- [AgnosticUI](https://github.com/AgnosticUI/agnosticui) - CLI-based UI component library that copies Lit web components directly into your project, with React and Vue wrappers.
 - [Apollo Elements](https://github.com/apollo-elements/apollo-elements) - Custom elements for using Apollo GraphQL with various web components libraries.
 - [AWC UI](https://github.com/awc-ui/core) - Material Design 3 component library built with Stencil and shipped as custom elements.
 - [Blackstone UI](https://github.com/kjantzer/bui) - Web components for creating interfaces by Blackstone Publishing.
