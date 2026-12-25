@@ -388,7 +388,7 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 
 ### Vue
 
-- [Using Web Components in Vue](https://coryrylan.com/blog/using-web-components-in-vue)
+- [Vue and Web Components](https://vuejs.org/guide/extras/web-components.html)
 
 ### Svelte
 
