@@ -56,9 +56,6 @@ A curated list of awesome Web Components resources.
   - [Talks](#talks)
 - [Usage Metrics](#usage-metrics)
 - [Web Platform Tests](#web-platform-tests)
-- [Proposals](#proposals)
-  - [Constructable Stylesheet Objects](#constructable-stylesheet-objects)
-  - [Custom State Pseudo Class](#custom-state-pseudo-class)
 - [Miscellaneous](#miscellaneous)
 - [Archive](#archive)
   - [Polyfills](#polyfills)
@@ -528,18 +525,6 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [wpt/shadow-dom](https://github.com/web-platform-tests/wpt/tree/master/shadow-dom)
 - [wpt/css-shadow](https://github.com/web-platform-tests/wpt/tree/master/css/css-shadow/part)
 - [wpt/template-element](https://github.com/web-platform-tests/wpt/tree/master/html/semantics/scripting-1/the-template-element)
-
-## Proposals
-
-### Constructable Stylesheet Objects
-
-- [Explainer](https://github.com/WICG/construct-stylesheets/blob/gh-pages/explainer.md)
-- [Constructable Stylesheets](https://www.chromestatus.com/feature/5394843094220800) - Feature in Chrome platform status.
-
-### Custom State Pseudo Class
-
-- [Blink: Intent to implement](https://groups.google.com/a/chromium.org/forum/#!topic/blink-dev/CApU9QIu3TM)
-- [`ElementInternals`'s `states` property and the `:state()` pseudo class](https://github.com/WICG/webcomponents/blob/gh-pages/proposals/custom-states-and-state-pseudo-class.md)
 
 ## Miscellaneous
 
