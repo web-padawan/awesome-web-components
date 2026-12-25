@@ -283,9 +283,7 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [github-elements](https://github.com/github/github-elements) - GitHub's Web Component collection.
 - [HAXTheWeb](https://github.com/haxtheweb/webcomponents) - Monorepo of HAX web components built with Lit and the DDD design system.
 - [Ignite UI Web Components](https://github.com/IgniteUI/igniteui-webcomponents) - Complete library of UI components from Infragistics.
-- [Joomla UI custom elements](https://github.com/joomla-projects/custom-elements) - Compilation of Joomla 4 Custom Elements.
 - [Ketch.UP](https://github.com/smeup/ketchup) - Web components library for Sme.UP.
-- [LDRS](https://github.com/GriffinJohnston/ldrs) - Lightweight, customizable loading animations/spinners.
 - [Lion Web Components](https://github.com/ing-bank/lion) - Set of highly performant, accessible and flexible Web Components.
 - [Lume](https://github.com/lume/lume) - Custom elements for 3D graphics. Built with Three.js for WebGL/WebGPU rendering, and Solid.js for reactivity and templating.
 - [Mutation testing elements](https://github.com/stryker-mutator/mutation-testing-elements) - Schema for mutation testing results with web components to visualize them.
@@ -358,8 +356,6 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 ### Integrations
 
 - [preact-custom-element](https://github.com/preactjs/preact-custom-element) - Generate/register a custom element from a preact component.
-- [react-shadow](https://github.com/Wildhoney/ReactShadow) - Utilise Shadow DOM in React with all the benefits of style encapsulation.
-- [@riotjs/custom-elements](https://github.com/riot/custom-elements) - Simple API to create vanilla custom elements with Riot.js.
 
 ## Frameworks
 
