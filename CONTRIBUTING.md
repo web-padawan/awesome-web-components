@@ -1,13 +1,64 @@
 # Contribution Guidelines
 
-Search previous suggestions before making a new one.
+This list focuses on current, high-value resources about Web Components.
+A correct format is not enough. Check that your suggestion meets the requirements below before you open a pull request.
 
-Please ensure your pull request adheres to the following guidelines:
+## Not Accepted
 
-- Use the following format: [Website Name](Link to website) - Brief description of what it is and, preferably, why it is awesome.
-- Use [title-casing](https://capitalizemytitle.com/).
-- Drop `A`/`An` from the beginning of a description.
-- Link additions should be added to the relevant category in **alphabetical order**.
-- New categories or improvements to the existing categorization are welcome.
+- Single components. Consider [Awesome Standalones](https://github.com/davatron5000/awesome-standalones) instead.
+- Projects where Web Components are only one of the publishing targets, next to React or other frameworks.
+- Archived, unmaintained, or experimental projects.
+- Articles that repeat the basics that the list already covers.
+
+## Requirements for Projects
+
+A project must meet all of these requirements:
+
+- **Foundation**: Custom elements are the core of the project. Framework wrappers around them are fine.
+- **Age**: The first public release is at least 6 months old.
+- **Activity**: The repository has commits from the last 12 months.
+- **Contributors**: At least two people have contributed meaningful work. Bots and AI agents do not count.
+- **Adoption**: People other than the authors use the project.
+- **Documentation**: The project has public documentation in English.
+
+To show adoption, provide at least one of the following:
+
+- 100 or more GitHub stars.
+- A public product or website that uses the project in production.
+- Published packages from other authors that depend on the project.
+
+It does not matter whether the code was written with AI tools. It matters who uses and maintains the project.
+
+## Requirements for Articles, Talks, and Books
+
+- The content covers current web standards, not deprecated APIs.
+- The content has a named author.
+- The content adds something that the listed resources do not cover.
+
+## Pull Request
+
+- Search open and closed pull requests before you make a new suggestion.
+- Suggest one resource in each pull request.
+- Use a clear title for the pull request and the commit, for example `Add Lit to Class Based`.
+- State your connection to the resource, for example if you are its author.
+- For a project, provide links that show how it meets each requirement.
+- Explain what the resource adds compared to the entries in the same section.
+- To suggest a new category, open an issue first.
+
+## Format
+
+- Use this format: `- [Name](link) - Description.`
+- For articles and talks, use the original title. The description is optional.
+- For projects, link to the source repository if it is public.
+- Write one short, factual description. Do not use marketing language.
+- Do not start the description with `A` or `An`.
+- Add the entry to the relevant category in **alphabetical order**.
 - Check your spelling and grammar.
-- The pull request and commit should have a useful title.
+
+## Review
+
+Pull requests that do not meet these requirements are closed with a link to this page.
+You can suggest the resource again when it meets them.
+
+The same requirements apply to the entries that are already in the list.
+Pull requests that remove outdated entries are welcome.
