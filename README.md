@@ -21,13 +21,13 @@ A curated list of awesome Web Components resources.
 - [Guides](#guides)
   - [Accessibility](#accessibility)
   - [Best Practices](#best-practices)
+  - [Styling](#styling)
   - [Tutorials](#tutorials)
   - [Examples](#examples)
 - [Articles](#articles)
   - [Architecture](#architecture)
   - [Interoperability](#interoperability)
   - [Advocacy](#advocacy)
-  - [Styling](#styling)
 - [Real World](#real-world)
   - [Case Studies](#case-studies)
   - [Component Libraries](#component-libraries)
@@ -175,6 +175,20 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Who doesn't love some slots?](https://dev.to/westbrook/who-doesnt-love-some-s-3de0)
 - [Your Content in Shadow DOM Portals](https://dev.to/westbrook/your-content-in-shadow-dom-portals-3cdb)
 
+### Styling
+
+- [Cross-Boundary CSS Features for Theming and Layout in Shadow DOM](https://shadow-dom-css.adobe.com/articles/cross-boundary-css-theming-layout-shadow-dom/)
+- [Does shadow DOM improve style performance?](https://nolanlawson.com/2021/08/15/does-shadow-dom-improve-style-performance/)
+- [Eschewing Shadow DOM](https://every-layout.dev/blog/eschewing-shadow-dom/)
+- [How Nordhealth uses Custom Properties in Web Components](https://web.dev/custom-properties-web-components/)
+- [Options for styling web components](https://nolanlawson.com/2021/01/03/options-for-styling-web-components/)
+- [Style scoping versus shadow DOM: which is fastest?](https://nolanlawson.com/2022/06/22/style-scoping-versus-shadow-dom-which-is-fastest/)
+- [Styling a Web Component](https://css-tricks.com/styling-a-web-component/)
+- [Styling in the Shadow DOM With CSS Shadow Parts](https://css-tricks.com/styling-in-the-shadow-dom-with-css-shadow-parts/)
+- [Thinking Through Styling Options for Web Components](https://css-tricks.com/thinking-through-styling-options-for-web-components/)
+- [Web Component Pseudo-Classes and Pseudo-Elements are Easier Than You Think](https://css-tricks.com/web-component-pseudo-classes-and-pseudo-elements/)
+- [Web Standards Meet User-Land: Using CSS-in-JS to Style Custom Elements](https://css-tricks.com/web-standards-meet-user-land-using-css-in-js-to-style-custom-elements/)
+
 ### Tutorials
 
 - [Build a Story Web Component with LitElement](https://dev.to/straversi/build-a-story-web-component-with-litelement-e59)
@@ -240,20 +254,6 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 - [What happened to web components?](https://blog.logrocket.com/what-happened-to-web-components/)
 - [You might not need shadow DOM](https://www.hjorthhansen.dev/you-might-not-need-shadow-dom/)
 - [Custom elements, shadow DOM and implicit form submission](https://www.hjorthhansen.dev/shadow-dom-and-forms/)
-
-### Styling
-
-- [Cross-Boundary CSS Features for Theming and Layout in Shadow DOM](https://shadow-dom-css.adobe.com/articles/cross-boundary-css-theming-layout-shadow-dom/)
-- [Does shadow DOM improve style performance?](https://nolanlawson.com/2021/08/15/does-shadow-dom-improve-style-performance/)
-- [Eschewing Shadow DOM](https://every-layout.dev/blog/eschewing-shadow-dom/)
-- [How Nordhealth uses Custom Properties in Web Components](https://web.dev/custom-properties-web-components/)
-- [Options for styling web components](https://nolanlawson.com/2021/01/03/options-for-styling-web-components/)
-- [Style scoping versus shadow DOM: which is fastest?](https://nolanlawson.com/2022/06/22/style-scoping-versus-shadow-dom-which-is-fastest/)
-- [Styling a Web Component](https://css-tricks.com/styling-a-web-component/)
-- [Styling in the Shadow DOM With CSS Shadow Parts](https://css-tricks.com/styling-in-the-shadow-dom-with-css-shadow-parts/)
-- [Thinking Through Styling Options for Web Components](https://css-tricks.com/thinking-through-styling-options-for-web-components/)
-- [Web Component Pseudo-Classes and Pseudo-Elements are Easier Than You Think](https://css-tricks.com/web-component-pseudo-classes-and-pseudo-elements/)
-- [Web Standards Meet User-Land: Using CSS-in-JS to Style Custom Elements](https://css-tricks.com/web-standards-meet-user-land-using-css-in-js-to-style-custom-elements/)
 
 ## Real World
 
