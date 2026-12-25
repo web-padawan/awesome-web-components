@@ -27,8 +27,7 @@ A curated list of awesome Web Components resources.
 - [Articles](#articles)
   - [Architecture](#architecture)
   - [Interoperability](#interoperability)
-  - [Opinions](#opinions)
-  - [Limitations](#limitations)
+  - [Advocacy](#advocacy)
   - [Styling](#styling)
 - [Real World](#real-world)
   - [Case Studies](#case-studies)
@@ -220,7 +219,9 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Web Components aren't a framework replacement - they're better than that](https://lamplightdev.com/blog/2020/01/18/web-components-arent-a-framework-replacement-theyre-better-than-that/)
 - [Web Components: Seamlessly interoperable](https://medium.com/@sergicontre/web-components-seamlessly-interoperable-82efd6989ca4)
 
-### Opinions
+### Advocacy
+
+Opinionated articles and debates about the strengths and limitations of Web Components, with the newest listed first.
 
 - [Liskov's Gun: The parallel evolution of React and Web Components](https://www.baldurbjarnason.com/2024/liskovs-gun/)
 - [Web Components are not Framework Components — and That’s Okay](https://lea.verou.me/blog/2024/wcs-vs-frameworks/)
@@ -236,14 +237,8 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Why it’s okay for web components to use frameworks](https://nolanlawson.com/2021/08/01/why-its-okay-for-web-components-to-use-frameworks/)
 - [Misadventures in web components](https://www.falldowngoboone.com/blog/misadventures-in-web-components/)
 - [What happened to web components?](https://blog.logrocket.com/what-happened-to-web-components/)
-- [The Flaws Of Web Components (And Possible Solutions)](https://www.thinktecture.com/web-components/web-components-flaws/)
-- [The Perks Of Web Components](https://www.thinktecture.com/web-components/web-components-perks/)
-- [There’s No Need To Hate Web Components](https://www.dannymoerkerke.com/blog/theres-no-need-to-hate-web-components/)
-
-### Limitations
-
-- [Custom elements, shadow DOM and implicit form submission](https://www.hjorthhansen.dev/shadow-dom-and-forms/)
 - [You might not need shadow DOM](https://www.hjorthhansen.dev/you-might-not-need-shadow-dom/)
+- [Custom elements, shadow DOM and implicit form submission](https://www.hjorthhansen.dev/shadow-dom-and-forms/)
 
 ### Styling
 
@@ -529,8 +524,11 @@ These materials are here for historical reasons only, they are grouped by years,
 
 - _2020-09-27_ [The Failed Criticism of Web Components](https://www.dannymoerkerke.com/blog/the-failed-criticism-of-web-components/)
 - _2020-09-24_ [The failed promise of Web Components](https://lea.verou.me/blog/2020/09/the-failed-promise-of-web-components/)
+- _2020-05-13_ [The Flaws Of Web Components (And Possible Solutions)](https://www.thinktecture.com/web-components/web-components-flaws/)
 - _2020-04-21_ [Shipping Web Components in 2020](https://dev.to/joe8bit/shipping-web-components-in-2020-2h54)
+- _2020-04-17_ [The Perks Of Web Components](https://www.thinktecture.com/web-components/web-components-perks/)
 - _2020-01-31_ [Modernizing Large Frontends with Web Components](https://speakerdeck.com/samjulien/modernizing-large-frontends-with-web-components) by [@samjulien](https://twitter.com/samjulien)
+- _2020-01-21_ [There’s No Need To Hate Web Components](https://www.dannymoerkerke.com/blog/theres-no-need-to-hate-web-components/)
 - _2020-01-07_ [CSS Shadow Parts are coming!](https://dev.to/webpadawan/css-shadow-parts-are-coming-mi5)
 
 #### 2019
