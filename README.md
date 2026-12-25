@@ -37,7 +37,6 @@ A curated list of awesome Web Components resources.
   - [Class Based](#class-based)
   - [Functional](#functional)
 - [Frameworks](#frameworks)
-  - [Interoperability](#interoperability)
   - [Angular](#angular)
   - [React](#react)
   - [Vue](#vue)
@@ -355,11 +354,7 @@ Opinionated articles and debates about the strengths and limitations of Web Comp
 
 ## Frameworks
 
-### Interoperability
-
-- [Custom Elements Everywhere](https://custom-elements-everywhere.com)
-- [Generating Config driven Dynamic Forms using Web Components](https://codeburst.io/generating-config-driven-dynamic-forms-using-web-components-7c8d400f7f2e)
-- [JavaScript frameworks, meet Web Components](https://www.voorhoede.nl/en/blog/javascript-frameworks-meet-web-components/)
+Web Components can be used [with any framework](https://custom-elements-everywhere.com/) or without one.
 
 ### Angular
 
@@ -510,12 +505,14 @@ These materials are here for historical reasons only, they are grouped by years,
 - _2019-03-22_ [Advanced Tooling for Web Components](https://css-tricks.com/advanced-tooling-for-web-components/)
 - _2019-03-18_ [An Introduction to Web Components](https://css-tricks.com/an-introduction-to-web-components/)
 - _2019-03-17_ [ING ❤ Web Components](https://dev.to/thepassle/ing--web-components-aef)
+- _2019-03-08_ [Generating Config driven Dynamic Forms using Web Components](https://codeburst.io/generating-config-driven-dynamic-forms-using-web-components-7c8d400f7f2e)
 - _2019-02-05_ [Developments in Web Components I’m excited about in 2019](https://medium.com/angular-in-depth/developments-in-web-components-im-excited-about-in-2019-3ae7751c2f64)
 
 #### 2018
 
 - _2018-12-20_ [Web components still need to be accessible](https://www.24a11y.com/2018/web-components-still-need-to-be-accessible/)
 - _2018-12-19_ [Styling Accessibility: A Web Components Approach](https://medium.com/@cfscorreia/styling-accessibility-a-web-components-approach-dc2aa8123eb2)
+- _2018-12-17_ [JavaScript frameworks, meet Web Components](https://www.voorhoede.nl/en/blog/javascript-frameworks-meet-web-components/)
 - _2018-11-29_ [The Rise of Shadow DOM](https://medium.com/front-end-hacking/the-rise-of-shadow-dom-84aa1f731e82)
 - _2018-11-28_ [Web Components 101: An Introduction to Web Components](https://www.telerik.com/blogs/web-components-101-an-introduction-to-web-components)
 - _2018-11-21_ [Get started with Vue web components](https://medium.com/@royprins/get-started-with-vue-web-components-593b3d5b3200)
