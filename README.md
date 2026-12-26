@@ -230,6 +230,8 @@ Articles about rendering web components on the server, with or without Declarati
 
 Opinionated articles and debates about the strengths and limitations of Web Components, with the newest listed first.
 
+- [On writing the custom elements section for Modern Web Guidance](https://castastrophe.blog/on-writing-the-custom-elements-section-for-modern-web-guidance/)
+- [Do web components have a future if nobody is writing them?](https://nolanlawson.com/2026/10/19/do-web-components-have-a-future-if-nobody-is-writing-them/)
 - [Liskov's Gun: The parallel evolution of React and Web Components](https://www.baldurbjarnason.com/2024/liskovs-gun/)
 - [Web Components are not Framework Components — and That’s Okay](https://lea.verou.me/blog/2024/wcs-vs-frameworks/)
 - [Web components are okay](https://nolanlawson.com/2024/09/28/web-components-are-okay/)
