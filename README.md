@@ -218,9 +218,12 @@ Articles about rendering web components on the server, with or without Declarati
 
 ### Styling
 
+- [A mental model for styling the Shadow DOM](https://knowler.dev/blog/a-mental-model-for-styling-the-shadow-dom)
 - [Cross-Boundary CSS Features for Theming and Layout in Shadow DOM](https://shadow-dom-css.adobe.com/articles/cross-boundary-css-theming-layout-shadow-dom/)
+- [Don't Rely on Default Attribute Values For Styling Web Components](https://dev.to/stuffbreaker/dont-rely-on-default-attribute-values-for-styling-web-components-1i1k)
 - [How Nordhealth uses Custom Properties in Web Components](https://web.dev/articles/custom-properties-web-components)
 - [Options for styling web components](https://nolanlawson.com/2021/01/03/options-for-styling-web-components/)
+- [Pros and cons of using Shadow DOM and style encapsulation](https://www.matuzo.at/blog/2023/pros-and-cons-of-shadow-dom)
 - [Styling in the Shadow DOM With CSS Shadow Parts](https://css-tricks.com/styling-in-the-shadow-dom-with-css-shadow-parts/)
 - [Web Component Pseudo-Classes and Pseudo-Elements are Easier Than You Think](https://css-tricks.com/web-component-pseudo-classes-and-pseudo-elements/)
 
