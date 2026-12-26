@@ -23,6 +23,7 @@ A curated list of awesome Web Components resources.
 - [Guides](#guides)
   - [Accessibility](#accessibility)
   - [Best Practices](#best-practices)
+  - [Performance and Internals](#performance-and-internals)
   - [Server-Side Rendering](#server-side-rendering)
   - [Styling](#styling)
   - [Tutorials](#tutorials)
@@ -179,6 +180,16 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Who doesn't love some slots?](https://dev.to/westbrook/who-doesnt-love-some-s-3de0)
 - [Your Content in Shadow DOM Portals](https://dev.to/westbrook/your-content-in-shadow-dom-portals-3cdb)
 
+### Performance and Internals
+
+- [Does shadow DOM improve style performance?](https://nolanlawson.com/2021/08/15/does-shadow-dom-improve-style-performance/)
+- [How fast are web components?](https://plainvanillaweb.com/blog/articles/2024-09-06-how-fast-are-web-components/)
+- [How Firefox renders web components](https://castastrophe.blog/guides/gecko-web-components-rendering/)
+- [Making Your Data-Intensive Custom Elements Faster](https://dev.to/stuffbreaker/making-your-data-intensive-custom-elements-faster-25if)
+- [Performance monitoring for web components](https://castastrophe.blog/performance-monitoring-for-web-components/)
+- [Style scoping versus shadow DOM: which is fastest?](https://nolanlawson.com/2022/06/22/style-scoping-versus-shadow-dom-which-is-fastest/)
+- [WPE performance considerations: shadow DOM](https://blogs.igalia.com/plampe/wpe-performance-considerations-shadow-dom/)
+
 ### Server-Side Rendering
 
 Articles about rendering web components on the server, with or without Declarative Shadow DOM.
@@ -193,10 +204,8 @@ Articles about rendering web components on the server, with or without Declarati
 ### Styling
 
 - [Cross-Boundary CSS Features for Theming and Layout in Shadow DOM](https://shadow-dom-css.adobe.com/articles/cross-boundary-css-theming-layout-shadow-dom/)
-- [Does shadow DOM improve style performance?](https://nolanlawson.com/2021/08/15/does-shadow-dom-improve-style-performance/)
 - [How Nordhealth uses Custom Properties in Web Components](https://web.dev/articles/custom-properties-web-components)
 - [Options for styling web components](https://nolanlawson.com/2021/01/03/options-for-styling-web-components/)
-- [Style scoping versus shadow DOM: which is fastest?](https://nolanlawson.com/2022/06/22/style-scoping-versus-shadow-dom-which-is-fastest/)
 - [Styling in the Shadow DOM With CSS Shadow Parts](https://css-tricks.com/styling-in-the-shadow-dom-with-css-shadow-parts/)
 - [Web Component Pseudo-Classes and Pseudo-Elements are Easier Than You Think](https://css-tricks.com/web-component-pseudo-classes-and-pseudo-elements/)
 
