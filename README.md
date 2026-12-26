@@ -183,6 +183,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 
 ### Custom Elements Manifest
 
+- [cem](https://bennypowers.dev/cem/) - Command-line tool with a manifest generator, development server, language server, and MCP server.
 - [Custom Elements Manifest Analyzer](https://custom-elements-manifest.open-wc.org/) - Generates a manifest from the source code of web components.
 - [Custom Elements Manifest schema](https://github.com/webcomponents/custom-elements-manifest)
 - [The killer feature of Web Components](https://daverupert.com/2025/10/custom-elements-manifest-killer-feature/)
