@@ -179,6 +179,9 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 - [Managing event listeners in custom elements](https://knowler.dev/blog/managing-event-listeners-in-custom-elements)
 - [Open Web Components Recommendations](https://open-wc.org)
 - [Supporting both automatic and manual registration of custom elements](https://component.kitchen/blog/posts/supporting-both-automatic-and-manual-registration-of-custom-elements)
+- [Web Component Best Practices](https://cianfrani.dev/posts/web-component-best-practices/)
+- [Web Components as Progressive Enhancement](https://cloudfour.com/thinks/web-components-as-progressive-enhancement/)
+- [Web Components Orientation](https://developer.chrome.com/docs/modern-web-guidance/guides/html/web-components)
 - [Who doesn't love some slots?](https://dev.to/westbrook/who-doesnt-love-some-s-3de0)
 - [Your Content in Shadow DOM Portals](https://dev.to/westbrook/your-content-in-shadow-dom-portals-3cdb)
 
