@@ -183,6 +183,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 
 ### Custom Elements Manifest
 
+- [Custom Elements Manifest Analyzer](https://custom-elements-manifest.open-wc.org/) - Codegen for Web Components.
 - [Custom Elements Manifest schema](https://github.com/webcomponents/custom-elements-manifest)
 - [The killer feature of Web Components](https://daverupert.com/2025/10/custom-elements-manifest-killer-feature/)
 - [The Missing Link for Web Components](https://blog.master.dev/the-missing-link-for-web-components/)
@@ -426,7 +427,6 @@ Web Components can be used [with any framework](https://custom-elements-everywhe
 
 ### Tools
 
-- [Custom Elements Manifest Analyzer](https://custom-elements-manifest.open-wc.org/) - Codegen for Web Components.
 - [@storybook/web-components](https://www.npmjs.com/package/@storybook/web-components) - UI development environment for plain web-component snippets.
 - [@web/storybook-builder](https://modern-web.dev/docs/storybook-builder/overview/) - Storybook builder with support for Web Components.
 - [Web Component Designer](https://github.com/node-projects/web-component-designer) - WYSIWYG designer for HTML pages and components, built as a web component.
