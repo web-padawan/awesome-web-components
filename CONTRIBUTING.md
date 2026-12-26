@@ -9,6 +9,7 @@ A correct format is not enough. Check that your suggestion meets the requirement
 - Projects where Web Components are only one of the publishing targets, next to React or other frameworks.
 - Archived, unmaintained, or experimental projects.
 - Articles that repeat the basics that the list already covers.
+- Pull requests that are fully AI-generated, and articles or lists that are mostly AI-generated.
 
 ## Requirements for Projects
 
@@ -39,7 +40,9 @@ It does not matter whether the code was written with AI tools. It matters who us
 ## Pull Request
 
 - Search open and closed pull requests before you make a new suggestion.
+- Suggest only resources that you have used or read and can personally recommend.
 - Suggest one resource in each pull request.
+- Open the pull request when it is ready for review, not as a draft.
 - Use a clear title for the pull request and the commit, for example `Add Lit to Class Based`.
 - State your connection to the resource, for example if you are its author.
 - For a project, provide links that show how it meets each requirement.
@@ -49,9 +52,10 @@ It does not matter whether the code was written with AI tools. It matters who us
 ## Format
 
 - Use this format: `- [Name](link) - Description.`
-- For articles and talks, use the original title. The description is optional.
+- For articles and talks, use the original title. Add a description if the title does not explain the content.
 - For projects, link to the source repository if it is public.
 - Write one short, factual description. Do not use marketing language.
+- Start the description with a capital letter and end it with a period.
 - Do not start the description with `A` or `An`.
 - Add the entry to the relevant category in **alphabetical order**. In Advocacy, list the newest articles first.
 - Check your spelling and grammar.

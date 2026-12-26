@@ -18,6 +18,8 @@
 
 ## Checklist
 
+- [ ] I have used or read this resource, and I recommend it.
+- [ ] I wrote this pull request myself. It is not fully AI-generated.
 - [ ] I searched open and closed pull requests for this resource.
 - [ ] This pull request adds one resource.
 - [ ] The resource meets the requirements in the contribution guidelines.
