@@ -183,6 +183,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 
 ### Custom Elements Manifest
 
+- [CEM Utilities](https://wc-toolkit.com/cem-utilities/overview/) - Functions for retrieving and transforming data from the Custom Elements Manifest.
 - [Custom Elements Manifest Analyzer](https://custom-elements-manifest.open-wc.org/) - Codegen for Web Components.
 - [Custom Elements Manifest schema](https://github.com/webcomponents/custom-elements-manifest)
 - [The killer feature of Web Components](https://daverupert.com/2025/10/custom-elements-manifest-killer-feature/)
